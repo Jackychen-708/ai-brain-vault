@@ -1,0 +1,50 @@
+# ============================================================
+# Obsidian 临时缓存（换机器不需要，且每次打开都会变，容易冲突）
+# ============================================================
+.obsidian/workspace.json
+.obsidian/workspace-mobile.json
+.obsidian/workspace.json.bak
+.obsidian/cache
+.obsidian/.obsidian-git-data
+
+# 回收站
+.trash/
+
+# ------------------------------------------------------------
+# 以下内容【刻意保留同步】，不要加进忽略列表：
+#   .obsidian/app.json                基础设置
+#   .obsidian/appearance.json         主题、字体、CSS 片段开关
+#   .obsidian/hotkeys.json            快捷键
+#   .obsidian/core-plugins.json       核心插件开关
+#   .obsidian/community-plugins.json  已启用第三方插件清单
+#   .obsidian/plugins/**              插件本体 + 插件设置（换电脑直接恢复）
+#   .obsidian/snippets/**             自定义 CSS 片段
+# ------------------------------------------------------------
+
+# ============================================================
+# 系统垃圾文件
+# ============================================================
+# macOS
+.DS_Store
+.AppleDouble
+.LSOverride
+._*
+
+# Windows
+Thumbs.db
+ehthumbs.db
+desktop.ini
+$RECYCLE.BIN/
+
+# Linux
+.directory
+
+# ============================================================
+# 编辑器 / 工具临时文件
+# ============================================================
+*.tmp
+*.temp
+*.swp
+*~
+*.bak
+.~lock.*
