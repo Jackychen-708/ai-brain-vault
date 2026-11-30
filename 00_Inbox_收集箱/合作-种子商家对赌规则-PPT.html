@@ -1280,7 +1280,7 @@
         <div class="t-cat" style="color:var(--accent)">计价 · PRICING</div>
         <h2 style="font-family:var(--sans),var(--sans-zh);font-weight:200;font-size:min(5.2vw,9.2vh);line-height:1;letter-spacing:-.025em;margin-top:1.6vh">100 播放 = 1 元</h2>
       </div>
-      <p style="font-family:var(--sans),var(--sans-zh);font-size:max(16px,1.04vw);line-height:1.6;color:var(--text-secondary);font-weight:400">按一个系列（或一个月）累计播放折算，没跑满按实际付，没有「差一点就全免费」的断崖。满 10 万播放，封顶 1000 元。</p>
+      <p style="font-family:var(--sans),var(--sans-zh);font-size:max(16px,1.04vw);line-height:1.6;color:var(--text-secondary);font-weight:400">按一个系列（或一个月）累计播放折算，没跑满按实际付，没有「差一点就全免费」的断崖。满 20 万播放，封顶 2000 元。</p>
     </div>
     <div class="bar-towers">
       <div class="bar-tower">
@@ -1300,7 +1300,7 @@
       </div>
       <div class="bar-tower">
         <span class="num-mega" style="color:var(--accent)">2000<span style="font-size:.32em;font-weight:300;opacity:.6;margin-left:.1em">元</span></span>
-        <span class="t-meta" style="color:var(--accent);margin:1vh 0 1.4vh">10 万播放 · 封顶</span>
+        <span class="t-meta" style="color:var(--accent);margin:1vh 0 1.4vh">20 万播放 · 封顶</span>
         <div style="height:30vh;background:var(--accent)"></div>
       </div>
     </div>
@@ -1338,7 +1338,7 @@
         <p class="col-desc">先出片、先发布，按后台实际播放量结算。跑不出量，这一单不收费。锚点以签单前抖加页面截图为准，双方当场确认。</p>
         <ul class="col-list">
           <li>先做片，后付钱</li>
-          <li>按实际播放折算，10 万封顶 1000</li>
+          <li>按实际播放折算，20 万封顶 2000</li>
           <li>没量不收费，定金全退</li>
         </ul>
       </div>
