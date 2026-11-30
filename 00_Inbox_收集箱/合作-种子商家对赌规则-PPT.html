@@ -1299,7 +1299,7 @@
         <div style="height:16vh;background:var(--ink)"></div>
       </div>
       <div class="bar-tower">
-        <span class="num-mega" style="color:var(--accent)">1000<span style="font-size:.32em;font-weight:300;opacity:.6;margin-left:.1em">元</span></span>
+        <span class="num-mega" style="color:var(--accent)">2000<span style="font-size:.32em;font-weight:300;opacity:.6;margin-left:.1em">元</span></span>
         <span class="t-meta" style="color:var(--accent);margin:1vh 0 1.4vh">10 万播放 · 封顶</span>
         <div style="height:30vh;background:var(--accent)"></div>
       </div>
