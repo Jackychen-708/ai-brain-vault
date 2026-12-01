@@ -1,0 +1,28 @@
+[Script Info]
+ScriptType: v4.00+
+PlayResX: 1920
+PlayResY: 1080
+
+[V4+ Styles]
+Format: Name, Fontname, Fontsize, PrimaryColour, SecondaryColour, OutlineColour, BackColour, Bold, Italic, Underline, StrikeOut, ScaleX, ScaleY, Spacing, Angle, BorderStyle, Outline, Shadow, Alignment, MarginL, MarginR, MarginV, Encoding
+Style: huazi_1,Sans,102,&H00FAF9F5,&H0000FFFF,&H00080908,&H00000000,0,0,0,0,100,100,0,-0,1,3,0,5,0,0,0,1
+Style: subtitle_2,Sans,60,&H00F2F4F3,&H0000FFFF,&H00000000,&H00000000,0,0,0,0,100,100,0,-0,1,0,0,5,0,0,0,1
+Style: subtitle_3,Sans,60,&H00F5F5F5,&H0000FFFF,&H00000000,&H00000000,0,0,0,0,100,100,0,-0,1,0,0,5,0,0,0,1
+Style: subtitle_4,Sans,59,&H00F5F5F5,&H0000FFFF,&H00000000,&H00000000,0,0,0,0,100,100,0,-0,1,0,0,5,0,0,0,1
+Style: subtitle_5,Sans,61,&H00F5F5F5,&H0000FFFF,&H00000000,&H00000000,0,0,0,0,100,100,0,-0,1,0,0,5,0,0,0,1
+Style: subtitle_6,Sans,67,&H00F5F5F5,&H0000FFFF,&H00000000,&H00000000,0,0,0,0,100,100,0,-0,1,0,0,5,0,0,0,1
+Style: subtitle_7,Sans,61,&H00F5F5F5,&H0000FFFF,&H00000000,&H00000000,0,0,0,0,100,100,0,0,1,0,0,5,0,0,0,1
+Style: huazi_8,Sans,143,&H00B2CDE2,&H0000FFFF,&H0089A2B8,&H00000000,0,0,0,0,100,100,0,-3,1,2,0,5,0,0,0,1
+Style: subtitle_9,Sans,56,&H00F5F5F5,&H0000FFFF,&H00000000,&H00000000,0,0,0,0,100,100,0,-0,1,0,0,5,0,0,0,1
+
+[Events]
+Format: Layer, Start, End, Style, Name, MarginL, MarginR, MarginV, Effect, Text
+Dialogue: 1,0:00:00.00,0:00:01.60,huazi_1,,0,0,0,,{\pos(951,242)\fad(200,200)}《我在古代卖管材2》
+Dialogue: 0,0:00:01.00,0:00:05.10,subtitle_2,,0,0,0,,{\pos(946,1003)}老弟，630PE管咋还没送到？曹操快攻城了，供水还没搞定！
+Dialogue: 0,0:00:07.00,0:00:08.70,subtitle_3,,0,0,0,,{\pos(945,1002)}没见您的车来装货啊！
+Dialogue: 0,0:00:09.90,0:00:11.90,subtitle_4,,0,0,0,,{\pos(946,1002)\fad(200,200)}就用牛车拉？牛都得累瘦二斤！
+Dialogue: 0,0:00:12.00,0:00:13.00,subtitle_5,,0,0,0,,{\pos(947,1002)}别管，直接装！
+Dialogue: 0,0:00:13.00,0:00:14.30,subtitle_6,,0,0,0,,{\pos(947,1003)}行！顾客是上帝！
+Dialogue: 0,0:00:16.50,0:00:19.50,subtitle_7,,0,0,0,,{\pos(948,1002)}有这管道，就算曹操围城，咱也不愁供水！
+Dialogue: 1,0:00:19.50,0:00:23.10,huazi_8,,0,0,0,,{\pos(1405,325)}鲲创管道
+Dialogue: 0,0:00:19.50,0:00:23.10,subtitle_9,,0,0,0,,{\pos(942,1002)}打仗要有粮，军营用水找鲲创管道！

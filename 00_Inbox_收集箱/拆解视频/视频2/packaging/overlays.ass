@@ -1,0 +1,32 @@
+[Script Info]
+ScriptType: v4.00+
+PlayResX: 1280
+PlayResY: 720
+
+[V4+ Styles]
+Format: Name, Fontname, Fontsize, PrimaryColour, SecondaryColour, OutlineColour, BackColour, Bold, Italic, Underline, StrikeOut, ScaleX, ScaleY, Spacing, Angle, BorderStyle, Outline, Shadow, Alignment, MarginL, MarginR, MarginV, Encoding
+Style: subtitle_1,Sans,47,&H00FAFAFA,&H0000FFFF,&H00080605,&H00000000,0,0,0,0,100,100,0,-0,1,2,0,5,0,0,0,1
+Style: subtitle_2,Sans,50,&H00FAFAFA,&H0000FFFF,&H00080605,&H00000000,0,0,0,0,100,100,0,-0,1,2,0,5,0,0,0,1
+Style: subtitle_3,Sans,49,&H00FAFAFA,&H0000FFFF,&H00080605,&H00000000,0,0,0,0,100,100,0,-0,1,2,0,5,0,0,0,1
+Style: subtitle_4,Sans,47,&H00FAFAFA,&H0000FFFF,&H00080605,&H00000000,0,0,0,0,100,100,0,-0,1,2,0,5,0,0,0,1
+Style: label_5,Sans,65,&H00968565,&H0000FFFF,&H00000000,&H00000000,0,0,0,0,100,100,0,-0,1,0,0,5,0,0,0,1
+Style: subtitle_6,Sans,46,&H00FAFAFA,&H0000FFFF,&H00080605,&H00000000,0,0,0,0,100,100,0,-0,1,2,0,5,0,0,0,1
+Style: subtitle_7,Sans,47,&H00FAFAFA,&H0000FFFF,&H00080605,&H00000000,0,0,0,0,100,100,0,-0,1,2,0,5,0,0,0,1
+Style: subtitle_8,Sans,46,&H00FAFAFA,&H0000FFFF,&H00080605,&H00000000,0,0,0,0,100,100,0,-0,1,2,0,5,0,0,0,1
+Style: subtitle_9,Sans,44,&H00FAFAFA,&H0000FFFF,&H00080605,&H00000000,0,0,0,0,100,100,0,-0,1,1,0,5,0,0,0,1
+Style: subtitle_10,Sans,43,&H00FAFAFA,&H0000FFFF,&H00080605,&H00000000,0,0,0,0,100,100,0,-0,1,1,0,5,0,0,0,1
+Style: subtitle_11,Sans,50,&H00FAFAFA,&H0000FFFF,&H00080605,&H00000000,0,0,0,0,100,100,0,-0,1,2,0,5,0,0,0,1
+
+[Events]
+Format: Layer, Start, End, Style, Name, MarginL, MarginR, MarginV, Effect, Text
+Dialogue: 0,0:00:00.30,0:00:02.10,subtitle_1,,0,0,0,,{\pos(638,623)}这钢材要是换个场景卖就好了
+Dialogue: 0,0:00:04.00,0:00:05.00,subtitle_2,,0,0,0,,{\pos(641,624)}拿这个戳他
+Dialogue: 0,0:00:05.00,0:00:06.60,subtitle_3,,0,0,0,,{\pos(639,623)}这个是Q235B的
+Dialogue: 0,0:00:10.30,0:00:12.30,subtitle_4,,0,0,0,,{\pos(640,623)}大圣我来助你
+Dialogue: 1,0:00:15.40,0:00:18.10,label_5,,0,0,0,,{\pos(301,232)\fad(200,200)}大禹
+Dialogue: 0,0:00:15.90,0:00:17.40,subtitle_6,,0,0,0,,{\pos(641,624)}怎么这么坚硬快走啊
+Dialogue: 0,0:00:17.40,0:00:18.80,subtitle_7,,0,0,0,,{\pos(638,624)}我要抵不住了
+Dialogue: 0,0:00:19.80,0:00:21.90,subtitle_8,,0,0,0,,{\pos(641,623)\fad(200,200)}快看那块正方形是什么
+Dialogue: 0,0:00:22.00,0:00:23.30,subtitle_9,,0,0,0,,{\pos(640,624)}哪个王八蛋把我的
+Dialogue: 0,0:00:23.30,0:00:24.50,subtitle_10,,0,0,0,,{\pos(640,623)}钢板扔外面去的
+Dialogue: 0,0:00:25.40,0:00:26.60,subtitle_11,,0,0,0,,{\pos(639,624)\fad(200,200)}又喝多了

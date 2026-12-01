@@ -1,0 +1,509 @@
+{
+  "text": [
+    {
+      "id": "text_001",
+      "kind": "subtitle",
+      "kind_zh": "字幕",
+      "t0": 0.3,
+      "t1": 2.1,
+      "text": "这钢材要是换个场景卖就好了",
+      "lines": [
+        "这钢材要是换个场景卖就好了"
+      ],
+      "bbox": [
+        0.2625,
+        0.8306,
+        0.4719,
+        0.0694
+      ],
+      "style": {
+        "fill_name": "白",
+        "fill": "#fafafa",
+        "stroke_name": "黑",
+        "stroke": "#050608",
+        "stroke_ratio": 0.031,
+        "weight": 0.076
+      },
+      "style_zh": "白字、黑描边、字高 6.9%（约 50px）",
+      "anim_in": {
+        "kind": "cut",
+        "kind_zh": "直接出现"
+      },
+      "anim_out": {
+        "kind": "cut_out",
+        "kind_zh": "直接消失"
+      },
+      "mid_motion": null,
+      "follows": null,
+      "part_of_picture": false,
+      "anchor": null,
+      "persistent": null
+    },
+    {
+      "id": "text_003",
+      "kind": "subtitle",
+      "kind_zh": "字幕",
+      "t0": 4.0,
+      "t1": 5.0,
+      "text": "拿这个戳他",
+      "lines": [
+        "拿这个戳他"
+      ],
+      "bbox": [
+        0.4086,
+        0.8292,
+        0.1844,
+        0.0736
+      ],
+      "style": {
+        "fill_name": "白",
+        "fill": "#fafafa",
+        "stroke_name": "黑",
+        "stroke": "#050608",
+        "stroke_ratio": 0.031,
+        "weight": 0.072
+      },
+      "style_zh": "白字、黑描边、字高 7.4%（约 53px）",
+      "anim_in": {
+        "kind": "slide",
+        "kind_zh": "滑入"
+      },
+      "anim_out": {
+        "kind": "cut_out",
+        "kind_zh": "直接消失"
+      },
+      "mid_motion": null,
+      "follows": null,
+      "part_of_picture": false,
+      "anchor": null,
+      "persistent": null
+    },
+    {
+      "id": "text_004",
+      "kind": "subtitle",
+      "kind_zh": "字幕",
+      "t0": 5.0,
+      "t1": 6.6,
+      "text": "这个是Q235B的",
+      "lines": [
+        "这个是Q235B的"
+      ],
+      "bbox": [
+        0.368,
+        0.8278,
+        0.2625,
+        0.075
+      ],
+      "style": {
+        "fill_name": "白",
+        "fill": "#fafafa",
+        "stroke_name": "黑",
+        "stroke": "#050608",
+        "stroke_ratio": 0.031,
+        "weight": 0.073
+      },
+      "style_zh": "白字、黑描边、字高 7.2%（约 52px）",
+      "anim_in": {
+        "kind": "cut",
+        "kind_zh": "直接出现"
+      },
+      "anim_out": {
+        "kind": "cut_out",
+        "kind_zh": "直接消失"
+      },
+      "mid_motion": null,
+      "follows": null,
+      "part_of_picture": false,
+      "anchor": null,
+      "persistent": null
+    },
+    {
+      "id": "text_007",
+      "kind": "subtitle",
+      "kind_zh": "字幕",
+      "t0": 10.3,
+      "t1": 12.3,
+      "text": "大圣我来助你",
+      "lines": [
+        "大圣我来助你"
+      ],
+      "bbox": [
+        0.3906,
+        0.8306,
+        0.2195,
+        0.0694
+      ],
+      "style": {
+        "fill_name": "白",
+        "fill": "#fafafa",
+        "stroke_name": "黑",
+        "stroke": "#050608",
+        "stroke_ratio": 0.031,
+        "weight": 0.078
+      },
+      "style_zh": "白字、黑描边、字高 6.8%（约 49px）",
+      "anim_in": {
+        "kind": "cut",
+        "kind_zh": "直接出现"
+      },
+      "anim_out": {
+        "kind": "cut_out",
+        "kind_zh": "直接消失"
+      },
+      "mid_motion": null,
+      "follows": null,
+      "part_of_picture": false,
+      "anchor": null,
+      "persistent": null
+    },
+    {
+      "id": "text_009",
+      "kind": "label",
+      "kind_zh": "文字标注",
+      "t0": 15.4,
+      "t1": 18.1,
+      "text": "大禹",
+      "lines": [
+        "大禹"
+      ],
+      "bbox": [
+        0.1867,
+        0.1514,
+        0.0969,
+        0.3417
+      ],
+      "style": {
+        "fill_name": "灰",
+        "fill": "#658596",
+        "weight": 0.05
+      },
+      "style_zh": "灰字、字高 33.6%（约 242px）",
+      "anim_in": {
+        "kind": "fade",
+        "kind_zh": "淡入"
+      },
+      "anim_out": {
+        "kind": "fade_out",
+        "kind_zh": "淡出"
+      },
+      "mid_motion": null,
+      "follows": null,
+      "part_of_picture": false,
+      "anchor": null,
+      "persistent": {
+        "cuts": 1
+      }
+    },
+    {
+      "id": "text_010",
+      "kind": "subtitle",
+      "kind_zh": "字幕",
+      "t0": 15.9,
+      "t1": 17.4,
+      "text": "怎么这么坚硬快走啊",
+      "lines": [
+        "怎么这么坚硬快走啊"
+      ],
+      "bbox": [
+        0.3367,
+        0.8333,
+        0.3281,
+        0.0667
+      ],
+      "style": {
+        "fill_name": "白",
+        "fill": "#fafafa",
+        "weight": 0.08,
+        "stroke_name": "黑",
+        "stroke": "#050608",
+        "stroke_ratio": 0.031
+      },
+      "style_zh": "白字、黑描边、字高 6.7%（约 48px）",
+      "anim_in": {
+        "kind": "cut",
+        "kind_zh": "直接出现"
+      },
+      "anim_out": {
+        "kind": "cut_out",
+        "kind_zh": "直接消失"
+      },
+      "mid_motion": null,
+      "follows": null,
+      "part_of_picture": false,
+      "anchor": null,
+      "persistent": null
+    },
+    {
+      "id": "text_011",
+      "kind": "subtitle",
+      "kind_zh": "字幕",
+      "t0": 17.4,
+      "t1": 18.8,
+      "text": "我要抵不住了",
+      "lines": [
+        "我要抵不住了"
+      ],
+      "bbox": [
+        0.3898,
+        0.8319,
+        0.218,
+        0.0695
+      ],
+      "style": {
+        "fill_name": "白",
+        "fill": "#fafafa",
+        "weight": 0.078,
+        "stroke_name": "黑",
+        "stroke": "#050608",
+        "stroke_ratio": 0.031
+      },
+      "style_zh": "白字、黑描边、字高 6.8%（约 49px）",
+      "anim_in": {
+        "kind": "cut",
+        "kind_zh": "直接出现"
+      },
+      "anim_out": {
+        "kind": "cut_out",
+        "kind_zh": "直接消失"
+      },
+      "mid_motion": null,
+      "follows": null,
+      "part_of_picture": false,
+      "anchor": null,
+      "persistent": null
+    },
+    {
+      "id": "text_012",
+      "kind": "subtitle",
+      "kind_zh": "字幕",
+      "t0": 19.8,
+      "t1": 21.9,
+      "text": "快看那块正方形是什么",
+      "lines": [
+        "快看那块正方形是什么"
+      ],
+      "bbox": [
+        0.3195,
+        0.8306,
+        0.3633,
+        0.068
+      ],
+      "style": {
+        "fill_name": "白",
+        "fill": "#fafafa",
+        "stroke_name": "黑",
+        "stroke": "#050608",
+        "stroke_ratio": 0.031,
+        "weight": 0.08
+      },
+      "style_zh": "白字、黑描边、字高 6.7%（约 48px）",
+      "anim_in": {
+        "kind": "fade",
+        "kind_zh": "淡入"
+      },
+      "anim_out": {
+        "kind": "cut_out",
+        "kind_zh": "直接消失"
+      },
+      "mid_motion": null,
+      "follows": null,
+      "part_of_picture": false,
+      "anchor": null,
+      "persistent": null
+    },
+    {
+      "id": "text_013",
+      "kind": "subtitle",
+      "kind_zh": "字幕",
+      "t0": 22.0,
+      "t1": 23.3,
+      "text": "哪个王八蛋把我的",
+      "lines": [
+        "哪个王八蛋把我的"
+      ],
+      "bbox": [
+        0.3547,
+        0.8333,
+        0.2906,
+        0.0667
+      ],
+      "style": {
+        "fill_name": "白",
+        "fill": "#fafafa",
+        "weight": 0.083,
+        "stroke_name": "黑",
+        "stroke": "#050608",
+        "stroke_ratio": 0.031
+      },
+      "style_zh": "白字、黑描边、字高 6.4%（约 46px）",
+      "anim_in": {
+        "kind": "cut",
+        "kind_zh": "直接出现"
+      },
+      "anim_out": {
+        "kind": "cut_out",
+        "kind_zh": "直接消失"
+      },
+      "mid_motion": null,
+      "follows": null,
+      "part_of_picture": false,
+      "anchor": null,
+      "persistent": null
+    },
+    {
+      "id": "text_014",
+      "kind": "subtitle",
+      "kind_zh": "字幕",
+      "t0": 23.3,
+      "t1": 24.5,
+      "text": "钢板扔外面去的",
+      "lines": [
+        "钢板扔外面去的"
+      ],
+      "bbox": [
+        0.3742,
+        0.8347,
+        0.2523,
+        0.0625
+      ],
+      "style": {
+        "fill_name": "白",
+        "fill": "#fafafa",
+        "weight": 0.085,
+        "stroke_name": "黑",
+        "stroke": "#050608",
+        "stroke_ratio": 0.031
+      },
+      "style_zh": "白字、黑描边、字高 6.2%（约 45px）",
+      "anim_in": {
+        "kind": "cut",
+        "kind_zh": "直接出现"
+      },
+      "anim_out": {
+        "kind": "cut_out",
+        "kind_zh": "直接消失"
+      },
+      "mid_motion": null,
+      "follows": null,
+      "part_of_picture": false,
+      "anchor": null,
+      "persistent": null
+    },
+    {
+      "id": "text_015",
+      "kind": "subtitle",
+      "kind_zh": "字幕",
+      "t0": 25.4,
+      "t1": 26.6,
+      "text": "又喝多了",
+      "lines": [
+        "又喝多了"
+      ],
+      "bbox": [
+        0.425,
+        0.8278,
+        0.1484,
+        0.0764
+      ],
+      "style": {
+        "fill_name": "白",
+        "fill": "#fafafa",
+        "stroke_name": "黑",
+        "stroke": "#050608",
+        "stroke_ratio": 0.031,
+        "weight": 0.071
+      },
+      "style_zh": "白字、黑描边、字高 7.5%（约 54px）",
+      "anim_in": {
+        "kind": "cut",
+        "kind_zh": "直接出现"
+      },
+      "anim_out": {
+        "kind": "fade_out",
+        "kind_zh": "淡出"
+      },
+      "mid_motion": null,
+      "follows": null,
+      "part_of_picture": false,
+      "anchor": null,
+      "persistent": null
+    }
+  ],
+  "stickers": [],
+  "sfx": [
+    {
+      "t": 2.36,
+      "type": "ding",
+      "description": null,
+      "source": "effects_stem",
+      "confidence": "medium",
+      "on": {
+        "type": "cut",
+        "what": "切镜",
+        "dt": -0.027,
+        "ref": null
+      }
+    },
+    {
+      "t": 5.82,
+      "type": "ding",
+      "description": null,
+      "source": "effects_stem",
+      "confidence": "medium",
+      "on": null
+    },
+    {
+      "t": 7.28,
+      "type": "pop",
+      "description": null,
+      "source": "effects_stem",
+      "confidence": "medium",
+      "on": null
+    },
+    {
+      "t": 7.77,
+      "type": "ding",
+      "description": null,
+      "source": "effects_stem",
+      "confidence": "medium",
+      "on": null
+    },
+    {
+      "t": 8.78,
+      "type": "pop",
+      "description": null,
+      "source": "effects_stem",
+      "confidence": "medium",
+      "on": null
+    },
+    {
+      "t": 9.96,
+      "type": "click",
+      "description": null,
+      "source": "effects_stem",
+      "confidence": "medium",
+      "on": null
+    },
+    {
+      "t": 17.73,
+      "type": "ding",
+      "description": null,
+      "source": "effects_stem",
+      "confidence": "medium",
+      "on": null
+    },
+    {
+      "t": 20.81,
+      "type": "ding",
+      "description": null,
+      "source": "effects_stem",
+      "confidence": "medium",
+      "on": {
+        "type": "cut",
+        "what": "切镜",
+        "dt": -0.01,
+        "ref": null
+      }
+    }
+  ]
+}

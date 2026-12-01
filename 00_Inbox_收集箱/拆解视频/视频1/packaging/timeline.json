@@ -1,0 +1,437 @@
+{
+  "text": [
+    {
+      "id": "text_001",
+      "kind": "huazi",
+      "kind_zh": "花字",
+      "t0": 0.0,
+      "t1": 1.6,
+      "text": "《我在古代卖管材2》",
+      "lines": [
+        "《我在古代卖管材2》"
+      ],
+      "bbox": [
+        0.2281,
+        0.1681,
+        0.5344,
+        0.1125
+      ],
+      "style": {
+        "fill_name": "白",
+        "fill": "#f5f9fa",
+        "stroke_name": "黑",
+        "stroke": "#080908",
+        "stroke_ratio": 0.03,
+        "multicolor": true,
+        "highlight_name": "黑",
+        "weight": 0.104,
+        "highlight_timing": "spoken"
+      },
+      "style_zh": "白字、黑描边、关键词黑色高亮、字高 9.9%（约 107px）",
+      "anim_in": null,
+      "anim_out": {
+        "kind": "fade_out",
+        "kind_zh": "淡出"
+      },
+      "mid_motion": true,
+      "follows": null,
+      "part_of_picture": false,
+      "anchor": null,
+      "persistent": null
+    },
+    {
+      "id": "text_002",
+      "kind": "subtitle",
+      "kind_zh": "字幕",
+      "t0": 1.0,
+      "t1": 5.1,
+      "text": "老弟，630PE管咋还没送到？曹操快攻城了，供水还没搞定！",
+      "lines": [
+        "老弟，630PE管咋还没送到？曹操快攻城了，供水还没搞定！"
+      ],
+      "bbox": [
+        0.0859,
+        0.8931,
+        0.8133,
+        0.0708
+      ],
+      "style": {
+        "fill_name": "白",
+        "fill": "#f3f4f2",
+        "weight": 0.108
+      },
+      "style_zh": "白字、字高 5.8%（约 63px）",
+      "anim_in": {
+        "kind": "cut",
+        "kind_zh": "直接出现"
+      },
+      "anim_out": {
+        "kind": "slide_out",
+        "kind_zh": "滑出"
+      },
+      "mid_motion": null,
+      "follows": null,
+      "part_of_picture": false,
+      "anchor": null,
+      "persistent": null
+    },
+    {
+      "id": "text_004",
+      "kind": "subtitle",
+      "kind_zh": "字幕",
+      "t0": 7.0,
+      "t1": 8.7,
+      "text": "没见您的车来装货啊！",
+      "lines": [
+        "没见您的车来装货啊！"
+      ],
+      "bbox": [
+        0.35,
+        0.8986,
+        0.2844,
+        0.0583
+      ],
+      "style": {
+        "fill_name": "白",
+        "fill": "#f5f5f5",
+        "weight": 0.111
+      },
+      "style_zh": "白字、字高 5.8%（约 63px）",
+      "anim_in": {
+        "kind": "cut",
+        "kind_zh": "直接出现"
+      },
+      "anim_out": {
+        "kind": "cut_out",
+        "kind_zh": "直接消失"
+      },
+      "mid_motion": null,
+      "follows": null,
+      "part_of_picture": false,
+      "anchor": null,
+      "persistent": null
+    },
+    {
+      "id": "text_005",
+      "kind": "subtitle",
+      "kind_zh": "字幕",
+      "t0": 9.9,
+      "t1": 11.9,
+      "text": "就用牛车拉？牛都得累瘦二斤！",
+      "lines": [
+        "就用牛车拉？牛都得累瘦二斤！"
+      ],
+      "bbox": [
+        0.2875,
+        0.8972,
+        0.4109,
+        0.0611
+      ],
+      "style": {
+        "fill_name": "白",
+        "fill": "#f5f5f5",
+        "weight": 0.112
+      },
+      "style_zh": "白字、字高 5.8%（约 62px）",
+      "anim_in": {
+        "kind": "fade",
+        "kind_zh": "淡入"
+      },
+      "anim_out": {
+        "kind": "fade_out",
+        "kind_zh": "淡出"
+      },
+      "mid_motion": null,
+      "follows": null,
+      "part_of_picture": false,
+      "anchor": null,
+      "persistent": null
+    },
+    {
+      "id": "text_006",
+      "kind": "subtitle",
+      "kind_zh": "字幕",
+      "t0": 12.0,
+      "t1": 13.0,
+      "text": "别管，直接装！",
+      "lines": [
+        "别管，直接装！"
+      ],
+      "bbox": [
+        0.3922,
+        0.8972,
+        0.2016,
+        0.0611
+      ],
+      "style": {
+        "fill_name": "白",
+        "fill": "#f5f5f5",
+        "weight": 0.089
+      },
+      "style_zh": "白字、字高 6.0%（约 64px）",
+      "anim_in": null,
+      "anim_out": null,
+      "mid_motion": null,
+      "follows": null,
+      "part_of_picture": false,
+      "anchor": null,
+      "persistent": null
+    },
+    {
+      "id": "text_007",
+      "kind": "subtitle",
+      "kind_zh": "字幕",
+      "t0": 13.0,
+      "t1": 14.3,
+      "text": "行！顾客是上帝！",
+      "lines": [
+        "行！顾客是上帝！"
+      ],
+      "bbox": [
+        0.375,
+        0.8944,
+        0.2367,
+        0.0681
+      ],
+      "style": {
+        "fill_name": "白",
+        "fill": "#f5f5f5",
+        "weight": 0.095
+      },
+      "style_zh": "白字、字高 6.8%（约 74px）",
+      "anim_in": null,
+      "anim_out": {
+        "kind": "cut_out",
+        "kind_zh": "直接消失"
+      },
+      "mid_motion": null,
+      "follows": null,
+      "part_of_picture": false,
+      "anchor": null,
+      "persistent": null
+    },
+    {
+      "id": "text_008",
+      "kind": "subtitle",
+      "kind_zh": "字幕",
+      "t0": 16.5,
+      "t1": 19.5,
+      "text": "有这管道，就算曹操围城，咱也不愁供水！",
+      "lines": [
+        "有这管道，就算曹操围城，咱也不愁供水！"
+      ],
+      "bbox": [
+        0.2102,
+        0.8972,
+        0.5672,
+        0.0611
+      ],
+      "style": {
+        "fill_name": "白",
+        "fill": "#f5f5f5",
+        "weight": 0.108
+      },
+      "style_zh": "白字、字高 6.0%（约 64px）",
+      "anim_in": {
+        "kind": "cut",
+        "kind_zh": "直接出现"
+      },
+      "anim_out": null,
+      "mid_motion": null,
+      "follows": null,
+      "part_of_picture": false,
+      "anchor": null,
+      "persistent": null
+    },
+    {
+      "id": "text_009",
+      "kind": "huazi",
+      "kind_zh": "花字",
+      "t0": 19.5,
+      "t1": 23.1,
+      "text": "鲲创管道",
+      "lines": [
+        "鲲创管道"
+      ],
+      "bbox": [
+        0.5898,
+        0.2069,
+        0.2836,
+        0.1889
+      ],
+      "style": {
+        "fill_name": "橙",
+        "fill": "#e2cdb2",
+        "stroke_name": "橙",
+        "stroke": "#b8a289",
+        "stroke_ratio": 0.012,
+        "multicolor": true,
+        "highlight_name": "黑",
+        "weight": 0.056
+      },
+      "style_zh": "橙字、橙描边、关键词黑色高亮、字高 18.9%（约 204px）",
+      "anim_in": {
+        "kind": "cut",
+        "kind_zh": "直接出现"
+      },
+      "anim_out": null,
+      "mid_motion": null,
+      "follows": null,
+      "part_of_picture": false,
+      "anchor": {
+        "line": "text_010",
+        "text": "打仗要有粮，军营用水找鲲创管道！",
+        "rel": "during",
+        "dt": 0.0,
+        "word": "鲲创管道"
+      },
+      "persistent": null
+    },
+    {
+      "id": "text_010",
+      "kind": "subtitle",
+      "kind_zh": "字幕",
+      "t0": 19.5,
+      "t1": 23.1,
+      "text": "打仗要有粮，军营用水找鲲创管道！",
+      "lines": [
+        "打仗要有粮，军营用水找鲲创管道！"
+      ],
+      "bbox": [
+        0.2562,
+        0.9,
+        0.4688,
+        0.0556
+      ],
+      "style": {
+        "fill_name": "白",
+        "fill": "#f5f5f5",
+        "weight": 0.119
+      },
+      "style_zh": "白字、字高 5.4%（约 59px）",
+      "anim_in": null,
+      "anim_out": null,
+      "mid_motion": null,
+      "follows": null,
+      "part_of_picture": false,
+      "anchor": null,
+      "persistent": null
+    }
+  ],
+  "stickers": [],
+  "sfx": [
+    {
+      "t": 0.06,
+      "type": "ding",
+      "description": null,
+      "source": "effects_stem",
+      "confidence": "medium",
+      "on": {
+        "type": "huazi_in",
+        "what": "花字「《我在古代卖管材2》」出现",
+        "dt": -0.06,
+        "ref": "text_001"
+      }
+    },
+    {
+      "t": 0.86,
+      "type": "ding",
+      "description": null,
+      "source": "effects_stem",
+      "confidence": "medium",
+      "on": {
+        "type": "subtitle_in",
+        "what": "字幕「老弟，630PE管咋还没送到？曹」出现",
+        "dt": 0.14,
+        "ref": "text_002"
+      }
+    },
+    {
+      "t": 1.94,
+      "type": "ding",
+      "description": null,
+      "source": "effects_stem",
+      "confidence": "medium",
+      "on": null
+    },
+    {
+      "t": 3.19,
+      "type": "ding",
+      "description": null,
+      "source": "effects_stem",
+      "confidence": "medium",
+      "on": null
+    },
+    {
+      "t": 4.48,
+      "type": "click",
+      "description": null,
+      "source": "effects_stem",
+      "confidence": "medium",
+      "on": null
+    },
+    {
+      "t": 5.67,
+      "type": "pop",
+      "description": null,
+      "source": "effects_stem",
+      "confidence": "medium",
+      "on": {
+        "type": "cut",
+        "what": "切镜",
+        "dt": -0.137,
+        "ref": null
+      }
+    },
+    {
+      "t": 6.11,
+      "type": "pop",
+      "description": null,
+      "source": "effects_stem",
+      "confidence": "medium",
+      "on": null
+    },
+    {
+      "t": 8.63,
+      "type": "ding",
+      "description": null,
+      "source": "effects_stem",
+      "confidence": "medium",
+      "on": {
+        "type": "cut",
+        "what": "切镜",
+        "dt": 0.037,
+        "ref": null
+      }
+    },
+    {
+      "t": 11.54,
+      "type": "ding",
+      "description": null,
+      "source": "effects_stem",
+      "confidence": "medium",
+      "on": null
+    },
+    {
+      "t": 14.53,
+      "type": "ding",
+      "description": null,
+      "source": "effects_stem",
+      "confidence": "medium",
+      "on": {
+        "type": "cut",
+        "what": "切镜",
+        "dt": -0.197,
+        "ref": null
+      }
+    },
+    {
+      "t": 15.83,
+      "type": "pop",
+      "description": null,
+      "source": "effects_stem",
+      "confidence": "medium",
+      "on": null
+    }
+  ]
+}

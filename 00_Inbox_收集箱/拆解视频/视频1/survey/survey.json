@@ -1,0 +1,49 @@
+{
+  "version": 4,
+  "source": {
+    "path": "mmexport1795787549870.mp4",
+    "duration": 23.1,
+    "size": [
+      1920,
+      1080
+    ],
+    "fps": 30.0
+  },
+  "rounds": [
+    [
+      "overview"
+    ],
+    [
+      "r2_s01"
+    ]
+  ],
+  "shots_estimate": {
+    "answer": 8,
+    "range": [
+      7,
+      10
+    ]
+  },
+  "scene_names": {
+    "r2_s01": [
+      {
+        "t": 0.833,
+        "name": "工地挖坑与绿袍人物"
+      },
+      {
+        "t": 15.967,
+        "name": "管道与绿袍人物"
+      }
+    ]
+  },
+  "detail": [
+    "kf_01"
+  ],
+  "detail_for": [
+    166,
+    260,
+    324,
+    430,
+    584
+  ]
+}

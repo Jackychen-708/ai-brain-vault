@@ -1,0 +1,453 @@
+{
+  "story": {
+    "summary": "第一人称材料短片，用前景双手和金属物件串联都市机甲、神话、洪水和太空，最后回到现代通道。",
+    "hook": "0–2.33 秒用工厂通道的金属反光吸引视线，再以亮线闪白切入都市奇观。",
+    "highlights": [
+      "5–8 秒在仰拍机甲的动作中插入 Q235B 字幕，使材料信息依附情节。",
+      "13.67 秒前后把方板和双手留在画面中，以失焦隐藏场景替换。",
+      "19.43–24.77 秒用黑场、舷窗爆炸、舱内反应逐步加码，回到原场景收口。"
+    ]
+  },
+  "cast": {
+    "style": "第一人称写实奇观。都市用冷灰高反差与尘雾，神话广场用金色逆光与辉光，洪水用低饱和灰蓝，科幻舱内用蓝橙对比；以金属反光、流体细节和运动模糊连接场景。",
+    "characters": [
+      {
+        "id": "A",
+        "name": "第一人称持物者",
+        "kind": "person",
+        "look": "多镜仅见前景双手，持杆、举板、扶挡板、持瓶",
+        "role": "保持跨场景主观视角",
+        "shots": [
+          1,
+          2,
+          3,
+          7,
+          8,
+          9,
+          13,
+          14
+        ]
+      },
+      {
+        "id": "B",
+        "name": "巨型机甲",
+        "kind": "person",
+        "look": "深色装甲、发亮眼部，高楼夹缝中的大比例构图",
+        "role": "都市段奇观",
+        "shots": [
+          2,
+          3
+        ]
+      },
+      {
+        "id": "C",
+        "name": "孙悟空造型人物",
+        "kind": "person",
+        "look": "金甲与红披风、猴相",
+        "role": "神话场景识别点",
+        "shots": [
+          5
+        ]
+      },
+      {
+        "id": "D",
+        "name": "大禹",
+        "kind": "person",
+        "look": "古装男子，左侧竖排文字指认",
+        "role": "洪水段叙事锚点",
+        "shots": [
+          8,
+          9
+        ]
+      },
+      {
+        "id": "E",
+        "name": "舱内男子",
+        "kind": "person",
+        "look": "短黑发、深色衣物，近景惊愕",
+        "role": "爆炸后的反应",
+        "shots": [
+          13
+        ]
+      }
+    ],
+    "scenes": [
+      {
+        "id": "S1",
+        "where": "现代厂区通道",
+        "look": "低机位中轴透视，暖色反光",
+        "shots": [
+          1,
+          14
+        ]
+      },
+      {
+        "id": "S2",
+        "where": "都市街谷",
+        "look": "深灰高楼、裂地、尘雾",
+        "shots": [
+          2,
+          3
+        ]
+      },
+      {
+        "id": "S3",
+        "where": "神话宫殿广场",
+        "look": "金色低角度光、开阔石面",
+        "shots": [
+          4,
+          5,
+          6,
+          7
+        ]
+      },
+      {
+        "id": "S4",
+        "where": "治水场景",
+        "look": "灰蓝巨浪、长挡板和古装群像",
+        "shots": [
+          8,
+          9
+        ]
+      },
+      {
+        "id": "S5",
+        "where": "科幻舱室",
+        "look": "冷色窗框、窗外金属板、橙色爆炸",
+        "shots": [
+          10,
+          11,
+          12,
+          13
+        ]
+      }
+    ],
+    "props": [
+      {
+        "name": "金属杆、金箍棒造型长棍、方形钢板和挡板",
+        "note": "形状与前景位置用于串起场景，Q235B 为片内口径",
+        "shots": [
+          1,
+          2,
+          3,
+          4,
+          6,
+          7,
+          8,
+          9,
+          10,
+          11,
+          12
+        ]
+      },
+      {
+        "name": "玻璃瓶",
+        "note": "用于首尾场景的轻松收尾",
+        "shots": [
+          14
+        ]
+      }
+    ]
+  },
+  "shots": [
+    {
+      "id": "shot_001",
+      "description": "低机位的第一人称视角沿现代厂区通道看向反光钢板，随后金白亮线覆盖画面。",
+      "evidence": [
+        "这一段光影和尺度可由实拍获得，转场也可独立后期合成；底片来源待确认。"
+      ],
+      "label_probs": {
+        "ai_video": 0.48,
+        "live_action": 0.52
+      },
+      "narrative": {
+        "role": "hook",
+        "point": "以平凡的材料和第一人称提问引出异变。"
+      },
+      "embedded_assets": [],
+      "replication": {
+        "image_prompt": "低机位的第一人称视角沿现代厂区通道看向反光钢板，随后金白亮线覆盖画面。",
+        "video_prompt": "低机位的第一人称视角沿现代厂区通道看向反光钢板，随后金白亮线覆盖画面。"
+      }
+    },
+    {
+      "id": "shot_002",
+      "description": "闪白后落到深色城市街面，手撑裂纹地面，金属杆入画，楼之间出现巨型装甲体。",
+      "evidence": [
+        "巨型机甲、裂地与尘烟属特效画面，AI 生成与 CG 合成仅凭成片难以完全区分。"
+      ],
+      "label_probs": {
+        "ai_video": 0.83,
+        "cg_3d": 0.17
+      },
+      "narrative": {
+        "role": "context",
+        "point": "进入都市奇观，建立持杆者与机甲的尺度反差。"
+      },
+      "embedded_assets": [],
+      "replication": {
+        "image_prompt": "闪白后落到深色城市街面，手撑裂纹地面，金属杆入画，楼之间出现巨型装甲体。",
+        "video_prompt": "闪白后落到深色城市街面，手撑裂纹地面，金属杆入画，楼之间出现巨型装甲体。"
+      }
+    },
+    {
+      "id": "shot_003",
+      "description": "手举杆抬头仰看机甲，建筑线条剧烈倾斜，字幕出现 Q235B。",
+      "evidence": [
+        "约 5.10 秒主要是同场景上仰与动作模糊，可与上一技术段连看。"
+      ],
+      "label_probs": {
+        "ai_video": 0.83,
+        "cg_3d": 0.17
+      },
+      "narrative": {
+        "role": "proof",
+        "point": "在动作中嵌入材料牌号。"
+      },
+      "embedded_assets": [],
+      "replication": {
+        "image_prompt": "手举杆抬头仰看机甲，建筑线条剧烈倾斜，字幕出现 Q235B。",
+        "video_prompt": "手举杆抬头仰看机甲，建筑线条剧烈倾斜，字幕出现 Q235B。"
+      }
+    },
+    {
+      "id": "shot_004",
+      "description": "金光中出现带卷纹的金色长棍，镜头快速横移。",
+      "evidence": [
+        "金白光效形成遮挡，物体与时空在遮挡中完成过渡。"
+      ],
+      "label_probs": {
+        "ai_video": 0.83,
+        "cg_3d": 0.17
+      },
+      "narrative": {
+        "role": "turn",
+        "point": "借相似的长条轮廓接到下一场。"
+      },
+      "embedded_assets": [],
+      "replication": {
+        "image_prompt": "金光中出现带卷纹的金色长棍，镜头快速横移。",
+        "video_prompt": "金光中出现带卷纹的金色长棍，镜头快速横移。"
+      }
+    },
+    {
+      "id": "shot_005",
+      "description": "红披风、金甲的孙悟空造型人物在宫殿式背景中出现。",
+      "evidence": [
+        "服装、宫殿和翻动披风呈写实特效风格，具体制作流程待确认。"
+      ],
+      "label_probs": {
+        "ai_video": 0.83,
+        "cg_3d": 0.17
+      },
+      "narrative": {
+        "role": "info",
+        "point": "用可辨认的神话人物迅速交代世界。"
+      },
+      "embedded_assets": [],
+      "replication": {
+        "image_prompt": "红披风、金甲的孙悟空造型人物在宫殿式背景中出现。",
+        "video_prompt": "红披风、金甲的孙悟空造型人物在宫殿式背景中出现。"
+      }
+    },
+    {
+      "id": "shot_006",
+      "description": "金色逆光下俯看开阔宫殿广场，前景板材由下进入。",
+      "evidence": [
+        "广场和举板动作延续至下一段，单独拆分主要是算法切点。"
+      ],
+      "label_probs": {
+        "ai_video": 0.83,
+        "cg_3d": 0.17
+      },
+      "narrative": {
+        "role": "info",
+        "point": "把视线从人物拉回产品。"
+      },
+      "embedded_assets": [],
+      "replication": {
+        "image_prompt": "金色逆光下俯看开阔宫殿广场，前景板材由下进入。",
+        "video_prompt": "金色逆光下俯看开阔宫殿广场，前景板材由下进入。"
+      }
+    },
+    {
+      "id": "shot_007",
+      "description": "双手举起深色方板，板面遮住广场中央，随后景物虚化换场。",
+      "evidence": [
+        "板和双手占位延续到下一场，利用模糊藏起背景替换。"
+      ],
+      "label_probs": {
+        "ai_video": 0.83,
+        "cg_3d": 0.17
+      },
+      "narrative": {
+        "role": "turn",
+        "point": "以方板作为跨场景的视觉锚点。"
+      },
+      "embedded_assets": [],
+      "replication": {
+        "image_prompt": "双手举起深色方板，板面遮住广场中央，随后景物虚化换场。",
+        "video_prompt": "双手举起深色方板，板面遮住广场中央，随后景物虚化换场。"
+      }
+    },
+    {
+      "id": "shot_008",
+      "description": "灰蓝巨浪撞向挡板，镜头横移到古装人群，左侧出竖排「大禹」。",
+      "evidence": [
+        "浪体规模、角色布置与先前广场明显不同，竖排字是后期人物标签。"
+      ],
+      "label_probs": {
+        "ai_video": 0.83,
+        "cg_3d": 0.17
+      },
+      "narrative": {
+        "role": "proof",
+        "point": "用大禹治水意象把板材放进虚构的高压场景。"
+      },
+      "embedded_assets": [],
+      "replication": {
+        "image_prompt": "灰蓝巨浪撞向挡板，镜头横移到古装人群，左侧出竖排「大禹」。",
+        "video_prompt": "灰蓝巨浪撞向挡板，镜头横移到古装人群，左侧出竖排「大禹」。"
+      },
+      "overlay_text": [
+        "大禹"
+      ]
+    },
+    {
+      "id": "shot_009",
+      "description": "视线转回扶着挡板的双手，浪头数次升高，末尾压暗。",
+      "evidence": [
+        "与上一段是同一洪水场景的回摇，约 16.47 秒无需理解为新增地点。"
+      ],
+      "label_probs": {
+        "ai_video": 0.83,
+        "cg_3d": 0.17
+      },
+      "narrative": {
+        "role": "proof",
+        "point": "让浪反复逼近，抬高紧张感。"
+      },
+      "embedded_assets": [],
+      "replication": {
+        "image_prompt": "视线转回扶着挡板的双手，浪头数次升高，末尾压暗。",
+        "video_prompt": "视线转回扶着挡板的双手，浪头数次升高，末尾压暗。"
+      }
+    },
+    {
+      "id": "shot_010",
+      "description": "黑场后出现科幻舱窗，窗外是正对镜头的方形金属板。",
+      "evidence": [
+        "沿舱窗框和同一块方板可与之后两段连看。"
+      ],
+      "label_probs": {
+        "ai_video": 0.62,
+        "cg_3d": 0.38
+      },
+      "narrative": {
+        "role": "turn",
+        "point": "将材料测试升级到太空。"
+      },
+      "embedded_assets": [],
+      "replication": {
+        "image_prompt": "黑场后出现科幻舱窗，窗外是正对镜头的方形金属板。",
+        "video_prompt": "黑场后出现科幻舱窗，窗外是正对镜头的方形金属板。"
+      }
+    },
+    {
+      "id": "shot_011",
+      "description": "舱窗外板面中心先亮起白光，接着出现橙色火团。",
+      "evidence": [
+        "窗框和方板连续；20.80 秒主要是爆炸起光，属于镜内事件。"
+      ],
+      "label_probs": {
+        "ai_video": 0.62,
+        "cg_3d": 0.38
+      },
+      "narrative": {
+        "role": "proof",
+        "point": "以爆炸制造视觉高潮。"
+      },
+      "embedded_assets": [],
+      "replication": {
+        "image_prompt": "舱窗外板面中心先亮起白光，接着出现橙色火团。",
+        "video_prompt": "舱窗外板面中心先亮起白光，接着出现橙色火团。"
+      }
+    },
+    {
+      "id": "shot_012",
+      "description": "火团仍在舱窗外，视线开始快速转向舱内。",
+      "evidence": [
+        "21.30 秒仍是同一爆炸的延续，随后快速甩向人物。"
+      ],
+      "label_probs": {
+        "ai_video": 0.62,
+        "cg_3d": 0.38
+      },
+      "narrative": {
+        "role": "proof",
+        "point": "从外部冲击过渡到角色反应。"
+      },
+      "embedded_assets": [],
+      "replication": {
+        "image_prompt": "火团仍在舱窗外，视线开始快速转向舱内。",
+        "video_prompt": "火团仍在舱窗外，视线开始快速转向舱内。"
+      }
+    },
+    {
+      "id": "shot_013",
+      "description": "舱内男子睁眼张口，前景双手攥住他肩颈附近的衣料，随后暗化虚焦。",
+      "evidence": [
+        "驾驶舱内蓝橙光与人物反应接续爆炸；人像是实拍合成或生成仍需工程核实。"
+      ],
+      "label_probs": {
+        "ai_video": 0.83,
+        "cg_3d": 0.17
+      },
+      "narrative": {
+        "role": "turn",
+        "point": "用夸张反应把特效落到人物身上。"
+      },
+      "embedded_assets": [],
+      "replication": {
+        "image_prompt": "舱内男子睁眼张口，前景双手攥住他肩颈附近的衣料，随后暗化虚焦。",
+        "video_prompt": "舱内男子睁眼张口，前景双手攥住他肩颈附近的衣料，随后暗化虚焦。"
+      },
+      "performance": {
+        "who": "舱内男子",
+        "emotion": "惊愕",
+        "face": "睁大眼睛，张口",
+        "body": "上身后缩，肩部衣服被前景双手拉住",
+        "key": true
+      }
+    },
+    {
+      "id": "shot_014",
+      "description": "回到开头的现代通道，双手举起装有琥珀色液体的玻璃瓶，瓶口推近镜头。",
+      "evidence": [
+        "构图与开头呼应，日常场景具备实拍可能，也可能为保持连续性而生成。"
+      ],
+      "label_probs": {
+        "ai_video": 0.48,
+        "live_action": 0.52
+      },
+      "narrative": {
+        "role": "payoff",
+        "point": "回到起点，用一个日常动作做反差收尾。"
+      },
+      "embedded_assets": [],
+      "replication": {
+        "image_prompt": "回到开头的现代通道，双手举起装有琥珀色液体的玻璃瓶，瓶口推近镜头。",
+        "video_prompt": "回到开头的现代通道，双手举起装有琥珀色液体的玻璃瓶，瓶口推近镜头。"
+      }
+    }
+  ],
+  "packaging": {
+    "stickers": [
+      {
+        "id": "sticker_01",
+        "is_overlay": false,
+        "what": "人物红披风入画"
+      }
+    ]
+  }
+}
