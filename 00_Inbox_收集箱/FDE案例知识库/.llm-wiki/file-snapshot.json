@@ -1,0 +1,1726 @@
+{
+  "version": 1,
+  "updatedAt": 1794130824246,
+  "files": {
+    "purpose.md": {
+      "hash": "bc8af6725f851c075fae86028a9cb744",
+      "size": 816,
+      "mtimeMs": 1789516146348
+    },
+    "raw/sources/Datawhale FDE实战营/2026-10-07-PRINCE可靠智能体.md": {
+      "hash": "bab4b8607d2298e501c1d8575be4fbb7",
+      "size": 47561,
+      "mtimeMs": 1791367774218
+    },
+    "raw/sources/Datawhale FDE实战营/2026-10-07-生成式AI质检.md": {
+      "hash": "deeb16a0586dbfb646b3a85824e66752",
+      "size": 7686,
+      "mtimeMs": 1791366607385
+    },
+    "raw/sources/Datawhale FDE实战营/Datawhale FDE实战营第一课：AI与FDE人才就业趋势访谈-2026年08月11日-来自【得到大脑】.md": {
+      "hash": "035fbb3025b816529e294fa5181a854e",
+      "size": 85931,
+      "mtimeMs": 1786544384180
+    },
+    "raw/sources/Datawhale FDE实战营/Datawhale FDE实战营第三课：企业AI落地中的知识梳理与应用讨论-2026年08月26日.md": {
+      "hash": "ee45b0b69bdb8453afed754be6549db2",
+      "size": 84010,
+      "mtimeMs": 1788361125991
+    },
+    "raw/sources/Datawhale FDE实战营/Datawhale FDE实战营第二课：企业AI落地的客户需求判断与实战经验分享-2026年08月12日-来自【得到大脑】.md": {
+      "hash": "bebf77ecd084dde3abe000fbf6b9bdc0",
+      "size": 93104,
+      "mtimeMs": 1786544426234
+    },
+    "raw/sources/Datawhale FDE实战营/Datawhale FDE实战营第四课：什么样的 AI 场景值得做？ .md": {
+      "hash": "2b16bddbac4db6584c83175ef2828b5b",
+      "size": 66921,
+      "mtimeMs": 1788361300969
+    },
+    "raw/sources/Datawhale FDE实战营/Datawhale社区FDE 来碰头 8.16 线下场.md": {
+      "hash": "4d4b571aad534ce640bfe0a4d9de9cd7",
+      "size": 149908,
+      "mtimeMs": 1788360850570
+    },
+    "raw/sources/Datawhale FDE实战营/Datawhale社区FDE实战课第七课： AI 落地前，企业知识如何变成可用资产？.md": {
+      "hash": "975e6f76a2dcab99d04710e49f569abd",
+      "size": 44127,
+      "mtimeMs": 1788360798764
+    },
+    "raw/sources/Datawhale FDE实战营/Datawhale社区FDE实战课第九课：企业AI落地技术选型讨论-模型、RAG、工作流与Agent-2026年09月01日.md": {
+      "hash": "f310a390223a257d80ad7dc2f8d39400",
+      "size": 71451,
+      "mtimeMs": 1788309038220
+    },
+    "raw/sources/Datawhale FDE实战营/Datawhale社区FDE实战课第五课：从老板的一句话，到一套可落地的 AI 方案.md": {
+      "hash": "cedd154bf2110e893a275e168668f4b7",
+      "size": 63562,
+      "mtimeMs": 1788361971023
+    },
+    "raw/sources/Datawhale FDE实战营/Datawhale社区FDE实战课第六课：AI在实体面包房的落地经验分享-2026年08月23日-来自【得到大脑】.md": {
+      "hash": "129b7f586df5dc89cfc2141484253abe",
+      "size": 79058,
+      "mtimeMs": 1787495346025
+    },
+    "raw/sources/Datawhale FDE实战营/Datawhale社区FDE实战课第十一课：AI 如何真正进入生产现场，而不只是停留在演示 Demo？.md": {
+      "hash": "da4a2ad936aad7911f74296e45b2097a",
+      "size": 48747,
+      "mtimeMs": 1789515814981
+    },
+    "raw/sources/Datawhale FDE实战营/Datawhale社区FDE实战课第十课：从 Demo 到生产：一次企业 AI 架构选择与部署复盘.md": {
+      "hash": "6b9ab88631a3fd76926eb7b50007ab0b",
+      "size": 23205,
+      "mtimeMs": 1788528952989
+    },
+    "raw/sources/Datawhale FDE实战营/逐字稿：FDE实战营No.13 _ AI 应用不是做完就能交：测试、验收与迭代闭环怎么设计？.md": {
+      "hash": "d41bbb0e281b33b0010d653b15985c92",
+      "size": 64765,
+      "mtimeMs": 1791366165153
+    },
+    "raw/sources/Datawhale FDE实战营/逐字稿：FDE实战营No.14 _ 央国企的AI原生应用，难点从来不在技术上——真实项目复盘.md": {
+      "hash": "459fafb18df08c3455dd4ea8c3e74257",
+      "size": 54153,
+      "mtimeMs": 1791366225564
+    },
+    "raw/sources/Datawhale FDE实战营/逐字稿：FDE实战营No.15 _ AI+大消费：从前沿部署工程，到前沿部署增长.md": {
+      "hash": "e816b6c834a9a478850d89a292692f96",
+      "size": 51716,
+      "mtimeMs": 1791366227231
+    },
+    "raw/sources/Datawhale FDE实战营/逐字稿：FDE实战营No.16 _ 从项目交付到持续运营：AI 应用如何真正进入企业工作流？.md": {
+      "hash": "90b9e24e874072652159c07c87183db2",
+      "size": 58154,
+      "mtimeMs": 1791366227441
+    },
+    "raw/sources/迈向自适应制造：制造业智能体实践白皮书.md": {
+      "hash": "57bce3912d7ce15def93efad46250c58",
+      "size": 114123,
+      "mtimeMs": 1790429002212
+    },
+    "schema.md": {
+      "hash": "ec14ae1b9b74f6e10d81af4d810386aa",
+      "size": 3340,
+      "mtimeMs": 1789516146347
+    },
+    "wiki/comparisons/大外资与中小企业AI落地路径差异.md": {
+      "hash": "1321376bf7fde337c89672b74130e4d1",
+      "size": 2278,
+      "mtimeMs": 1789517322002
+    },
+    "wiki/concepts/90到95准确率辅助定位.md": {
+      "hash": "54bfeeec08a2be787193a3aef97fe90d",
+      "size": 1300,
+      "mtimeMs": 1789521428736
+    },
+    "wiki/concepts/AI-native组织判据.md": {
+      "hash": "8ee4ef44be2ec851051a4f0fc560baac",
+      "size": 2150,
+      "mtimeMs": 1789518693169
+    },
+    "wiki/concepts/AI人才供需错配.md": {
+      "hash": "bb08d0b8570007c101a4ed164b711a60",
+      "size": 2366,
+      "mtimeMs": 1789516360831
+    },
+    "wiki/concepts/AI场景Timing问题.md": {
+      "hash": "ab1e1dac6a39fbfa0212a19c871fea04",
+      "size": 1439,
+      "mtimeMs": 1789517321996
+    },
+    "wiki/concepts/AI场景评估四标准.md": {
+      "hash": "55d7aa54cc7a518eec4ecac1f8d1be92",
+      "size": 2413,
+      "mtimeMs": 1789517321972
+    },
+    "wiki/concepts/AI场景频率判据.md": {
+      "hash": "484b26e5e8d4aa1dea5eaf4692d5d5ef",
+      "size": 1487,
+      "mtimeMs": 1789518693152
+    },
+    "wiki/concepts/AI实习生定位.md": {
+      "hash": "18faa4b0fbf2144a9293c5fd2274e5b4",
+      "size": 1583,
+      "mtimeMs": 1789520047570
+    },
+    "wiki/concepts/AI岗位三层分类.md": {
+      "hash": "8927bf7db9a38bc392f71af7a983912f",
+      "size": 2301,
+      "mtimeMs": 1789516360836
+    },
+    "wiki/concepts/AI应用上线非100分.md": {
+      "hash": "64a945233a784d078dcf13d966dba391",
+      "size": 1427,
+      "mtimeMs": 1789517321985
+    },
+    "wiki/concepts/AI落地人员阻力应对.md": {
+      "hash": "dc6e5f0daf8808ca05d598830db8026e",
+      "size": 2122,
+      "mtimeMs": 1789520046994
+    },
+    "wiki/concepts/AI落地新岗位.md": {
+      "hash": "ce1e5d06a857e319960a18b88d8e5292",
+      "size": 2943,
+      "mtimeMs": 1789517692329
+    },
+    "wiki/concepts/AI落地自检十问.md": {
+      "hash": "f44b48be2bf54600d627db35242dc8d6",
+      "size": 2356,
+      "mtimeMs": 1789518693159
+    },
+    "wiki/concepts/AI落地路线图.md": {
+      "hash": "695c76dedcc2999942ac094347b3543c",
+      "size": 1826,
+      "mtimeMs": 1789518693156
+    },
+    "wiki/concepts/AI起源于物理世界终回物理世界.md": {
+      "hash": "30fa1c60268e46e473a1467ab18dd671",
+      "size": 2269,
+      "mtimeMs": 1789518693137
+    },
+    "wiki/concepts/AI转型切入点选择.md": {
+      "hash": "beb3eeedda38826595e20bdc15db36f0",
+      "size": 1848,
+      "mtimeMs": 1789516668717
+    },
+    "wiki/concepts/AI输出准确性保障.md": {
+      "hash": "193ba4a090012452a9df73332232b61c",
+      "size": 1853,
+      "mtimeMs": 1789520061868
+    },
+    "wiki/concepts/AI通用职业素养.md": {
+      "hash": "d3b0b24d692a6722caedd46e755c7aeb",
+      "size": 2103,
+      "mtimeMs": 1789516360829
+    },
+    "wiki/concepts/Agent与Workflow选型标准.md": {
+      "hash": "f5ae295c778382cc4f8f57d327e2ade4",
+      "size": 2532,
+      "mtimeMs": 1789521428708
+    },
+    "wiki/concepts/Agent友好环境五要素.md": {
+      "hash": "9739a586344a1b5e1a76517fb139c6fd",
+      "size": 3309,
+      "mtimeMs": 1789519124429
+    },
+    "wiki/concepts/Agent小镇与拟人化协作团队.md": {
+      "hash": "3b3da7dbeb1b8256bc427d794c9a92a0",
+      "size": 1707,
+      "mtimeMs": 1789521428746
+    },
+    "wiki/concepts/B2B商机合格性筛选.md": {
+      "hash": "c47a3b4ec2d1cee0ebc7a8512b6c018c",
+      "size": 2687,
+      "mtimeMs": 1789517001005
+    },
+    "wiki/concepts/DIKW模型.md": {
+      "hash": "90e93e1d5e428ba359c73459298b49a7",
+      "size": 1543,
+      "mtimeMs": 1789517692315
+    },
+    "wiki/concepts/Demo与生产落地鸿沟.md": {
+      "hash": "334a06f929a4d7c6e9ee3f95390368e6",
+      "size": 1899,
+      "mtimeMs": 1789517001030
+    },
+    "wiki/concepts/Demo初版交付跑偏.md": {
+      "hash": "2597d38f1767293726d313fb558c4184",
+      "size": 2042,
+      "mtimeMs": 1789518087655
+    },
+    "wiki/concepts/Demo到生产的技术架构.md": {
+      "hash": "d5786d91973ba9936c0f21b1ad96e2eb",
+      "size": 1971,
+      "mtimeMs": 1789518087652
+    },
+    "wiki/concepts/FDE与定开外包区别.md": {
+      "hash": "a923864527407fa4a83289052886a317",
+      "size": 2108,
+      "mtimeMs": 1789517001032
+    },
+    "wiki/concepts/FDE前沿部署工程师.md": {
+      "hash": "bdaf3eb199d9a5ba4ae82eb68ca1c6d6",
+      "size": 3328,
+      "mtimeMs": 1789516360826
+    },
+    "wiki/concepts/FDE岗位分类.md": {
+      "hash": "95eff22805c7c51c35272cea68783ecf",
+      "size": 2306,
+      "mtimeMs": 1789517001037
+    },
+    "wiki/concepts/FDE新人入行建议.md": {
+      "hash": "3e37446713f15907195f1a4c7af3b794",
+      "size": 2931,
+      "mtimeMs": 1789517001040
+    },
+    "wiki/concepts/FDE理想团队协作模式.md": {
+      "hash": "12eda5a0a193684e6301ed6fbab84781",
+      "size": 1886,
+      "mtimeMs": 1789520061884
+    },
+    "wiki/concepts/FDE被神化.md": {
+      "hash": "5aaf99f249800b2300569ee3d5281ed0",
+      "size": 1636,
+      "mtimeMs": 1789517321990
+    },
+    "wiki/concepts/FDE角色分工链路.md": {
+      "hash": "6dff0935876c12b42c4a21e8317d0a77",
+      "size": 2470,
+      "mtimeMs": 1789518087661
+    },
+    "wiki/concepts/FDS部署策略师.md": {
+      "hash": "82fea933624a6559b3cae19e8345ed67",
+      "size": 1867,
+      "mtimeMs": 1789517321988
+    },
+    "wiki/concepts/OPD一个人就是一个部门.md": {
+      "hash": "19d8f48d8810bd785c7318e6ec0937a0",
+      "size": 1502,
+      "mtimeMs": 1791290493235
+    },
+    "wiki/concepts/RAG-Workflow-Agent三件套.md": {
+      "hash": "6e7ed564df3289f41450091d32b4235b",
+      "size": 2056,
+      "mtimeMs": 1789519124529
+    },
+    "wiki/concepts/RAG准确率瓶颈.md": {
+      "hash": "970ff9ab57544222d81812896b14b5a5",
+      "size": 2061,
+      "mtimeMs": 1789521428723
+    },
+    "wiki/concepts/RAG核心价值.md": {
+      "hash": "e05b9b0f024a71e755dc284e96f1adc1",
+      "size": 2031,
+      "mtimeMs": 1789521428721
+    },
+    "wiki/concepts/Workflow不写死与Skill替代.md": {
+      "hash": "ec78879ab695f612fbfff1c75b3048cb",
+      "size": 2140,
+      "mtimeMs": 1789519124593
+    },
+    "wiki/concepts/human-in-the-loop人在回路.md": {
+      "hash": "6bff75935c4407a73a18086ba4758ab2",
+      "size": 1817,
+      "mtimeMs": 1789516668710
+    },
+    "wiki/concepts/三层协议分工OPC-UA-MCP-A2A.md": {
+      "hash": "4af00b0ecf5f409fd8b36edfbf246402",
+      "size": 1372,
+      "mtimeMs": 1791290493249
+    },
+    "wiki/concepts/三方对齐老板业务技术.md": {
+      "hash": "9a271cdb53da877aade5e558af1555a7",
+      "size": 1542,
+      "mtimeMs": 1789518693144
+    },
+    "wiki/concepts/三次试错法.md": {
+      "hash": "7b7a33af435d1f64b0ff342d38678538",
+      "size": 2178,
+      "mtimeMs": 1789517001022
+    },
+    "wiki/concepts/不是所有问题都需要AI.md": {
+      "hash": "25b1857c3703ab563e2c2f13d8d19025",
+      "size": 1533,
+      "mtimeMs": 1789518087668
+    },
+    "wiki/concepts/不确定性的承担者转移.md": {
+      "hash": "4e2661f94a71d2a393d47f13a9120a52",
+      "size": 2977,
+      "mtimeMs": 1789519124412
+    },
+    "wiki/concepts/专业名词映射图谱.md": {
+      "hash": "9e603e883f3698458a8e53a5b1a6a7eb",
+      "size": 1709,
+      "mtimeMs": 1789517692335
+    },
+    "wiki/concepts/业务转译能力.md": {
+      "hash": "886e5857e0051fc654335c190a0e834d",
+      "size": 2134,
+      "mtimeMs": 1789516360834
+    },
+    "wiki/concepts/个人AI知识体系分层.md": {
+      "hash": "9e112c6a9285cda05f387e41c6e2c3b8",
+      "size": 1656,
+      "mtimeMs": 1789521428757
+    },
+    "wiki/concepts/云端本地与混合部署选型.md": {
+      "hash": "087a6cc900d6cd6508667d4bb96929fd",
+      "size": 2346,
+      "mtimeMs": 1789519124614
+    },
+    "wiki/concepts/人与AI双向迭代.md": {
+      "hash": "434b7521d6bb78e209230bddfccd79d7",
+      "size": 2038,
+      "mtimeMs": 1791290493269
+    },
+    "wiki/concepts/从自动化迈向自适应.md": {
+      "hash": "b7f256154c957fc331d00d3feb1f2943",
+      "size": 1977,
+      "mtimeMs": 1791290493238
+    },
+    "wiki/concepts/任务级岗位级组织级智能体.md": {
+      "hash": "fb19cc358a2008538b575ea712701907",
+      "size": 1536,
+      "mtimeMs": 1791290493225
+    },
+    "wiki/concepts/任务级砖岗位级墙组织是楼.md": {
+      "hash": "e0553ba8d156798359c5d2c1949dad71",
+      "size": 638,
+      "mtimeMs": 1791290493229
+    },
+    "wiki/concepts/企业AI工作台.md": {
+      "hash": "a96c5415f884c6571e6e58a3027033e2",
+      "size": 1574,
+      "mtimeMs": 1791290493218
+    },
+    "wiki/concepts/企业AI成本考量的合规分界线.md": {
+      "hash": "0250f1465432ee9f5a77f73e7907b68f",
+      "size": 1695,
+      "mtimeMs": 1789521428739
+    },
+    "wiki/concepts/企业AI技术栈层级关系.md": {
+      "hash": "8134b5be86a0ba0f07b2f5f704f109ad",
+      "size": 2233,
+      "mtimeMs": 1789521428700
+    },
+    "wiki/concepts/企业AI落地五级成熟度模型.md": {
+      "hash": "514c83a638a79a2b1437f9124c775f07",
+      "size": 1797,
+      "mtimeMs": 1789517001012
+    },
+    "wiki/concepts/企业客户AI需求分层.md": {
+      "hash": "631ed2f113de3eb8a1b108879022f5a3",
+      "size": 3015,
+      "mtimeMs": 1789520061899
+    },
+    "wiki/concepts/企业选型求稳与灰度替换.md": {
+      "hash": "085c8753ec559becc7485d0c527ee5a5",
+      "size": 1408,
+      "mtimeMs": 1789521428744
+    },
+    "wiki/concepts/使用者等于改造者等于受益者.md": {
+      "hash": "9f03ec6b0d00981a42d818a70e183792",
+      "size": 1764,
+      "mtimeMs": 1789518693147
+    },
+    "wiki/concepts/信息与知识区分.md": {
+      "hash": "f197bb3488afab5e63b0e2e3c451f896",
+      "size": 2107,
+      "mtimeMs": 1789516668700
+    },
+    "wiki/concepts/先建平台与先看价值.md": {
+      "hash": "2baad5e91e1635cb49e76f7ae3c40007",
+      "size": 2258,
+      "mtimeMs": 1789517692332
+    },
+    "wiki/concepts/先项目管理再接AI.md": {
+      "hash": "cdf319ef39900ea7e4be7c5357349a00",
+      "size": 2073,
+      "mtimeMs": 1789518087650
+    },
+    "wiki/concepts/具身智能产线现状.md": {
+      "hash": "facef1d8184e40d9fe87af6d4d22ddf6",
+      "size": 1953,
+      "mtimeMs": 1789518693172
+    },
+    "wiki/concepts/内萃外取.md": {
+      "hash": "37ae471f25c1ddcf7598e4893f4b7870",
+      "size": 2001,
+      "mtimeMs": 1789517692327
+    },
+    "wiki/concepts/决策式AI与生成式AI结合.md": {
+      "hash": "fa1c8a20e62d2d2263c65611473729d4",
+      "size": 1440,
+      "mtimeMs": 1789517321976
+    },
+    "wiki/concepts/创新不能用KPI管理.md": {
+      "hash": "8af4c12ba21dac3fd2785ceb6281e339",
+      "size": 1673,
+      "mtimeMs": 1789518693167
+    },
+    "wiki/concepts/制造业AI落地五大趋势.md": {
+      "hash": "d75425d4c15fdc3e1647ef3f4dff731f",
+      "size": 1528,
+      "mtimeMs": 1789518693142
+    },
+    "wiki/concepts/制造业升级三个核心卡点.md": {
+      "hash": "6fdffde40e1e0b103f8053afd44471b7",
+      "size": 2332,
+      "mtimeMs": 1791290493272
+    },
+    "wiki/concepts/制造业智能体应用演进全景地图.md": {
+      "hash": "4b061fcf9f8c644eb32083b39453eb5b",
+      "size": 1964,
+      "mtimeMs": 1791290493232
+    },
+    "wiki/concepts/制造业知识库两阶段落地路径.md": {
+      "hash": "8491aaeb6b885fa80d6c44da43bcf5fc",
+      "size": 1459,
+      "mtimeMs": 1789521428734
+    },
+    "wiki/concepts/制造业自适应三个重点方向.md": {
+      "hash": "d78976748d9dd345c704ae92cada2234",
+      "size": 2294,
+      "mtimeMs": 1791290493275
+    },
+    "wiki/concepts/受控的自主.md": {
+      "hash": "fb42e8a6c8418489d9aa6fe58838698c",
+      "size": 1436,
+      "mtimeMs": 1791290493242
+    },
+    "wiki/concepts/名菜模式抽象复用.md": {
+      "hash": "a7f3ac7b7aa5a309fb359fcc6aa27446",
+      "size": 2554,
+      "mtimeMs": 1789518389958
+    },
+    "wiki/concepts/员工知识蒸馏.md": {
+      "hash": "fac9b14798e8bdde1f97f5bc8989e044",
+      "size": 2714,
+      "mtimeMs": 1789520061916
+    },
+    "wiki/concepts/咨询做what-why技术做how.md": {
+      "hash": "96cc7c45f2a94413743caf727f1c5be3",
+      "size": 1340,
+      "mtimeMs": 1789517321982
+    },
+    "wiki/concepts/咨询顾问外脑角色.md": {
+      "hash": "8086213d713c689b4300f90d62a0453e",
+      "size": 1816,
+      "mtimeMs": 1789517321979
+    },
+    "wiki/concepts/品牌的边界就是AI的边界.md": {
+      "hash": "9227fbf6e542baac0b6345ea25047dbf",
+      "size": 2209,
+      "mtimeMs": 1789518389943
+    },
+    "wiki/concepts/垂直行业飞轮.md": {
+      "hash": "801d7d83185a1860dfd59750ade57244",
+      "size": 2515,
+      "mtimeMs": 1789518087664
+    },
+    "wiki/concepts/培训切入与DiscoveryWorkshop.md": {
+      "hash": "808d3eb00fbcca458bd39e8882b66d71",
+      "size": 2260,
+      "mtimeMs": 1789517001015
+    },
+    "wiki/concepts/复杂问题拆分大模型舒适区.md": {
+      "hash": "96332a505275d7367eacbfaad91d9996",
+      "size": 2428,
+      "mtimeMs": 1789518389955
+    },
+    "wiki/concepts/多模型灰度部署.md": {
+      "hash": "167d7c245ebfbfe7bb67c430a7c9b3cf",
+      "size": 1384,
+      "mtimeMs": 1789521428718
+    },
+    "wiki/concepts/实体消费人机协同边界.md": {
+      "hash": "914d7054118016f7ab1369d926a92bfe",
+      "size": 2386,
+      "mtimeMs": 1789518389946
+    },
+    "wiki/concepts/客户与用户区分.md": {
+      "hash": "b6dafd43204dceebfca2b2b5b15cdfde",
+      "size": 1435,
+      "mtimeMs": 1789519124574
+    },
+    "wiki/concepts/客户筛选与预期管理.md": {
+      "hash": "8c75be12fb69b3dcc0f662c5985685b5",
+      "size": 1739,
+      "mtimeMs": 1789517001027
+    },
+    "wiki/concepts/容错率决定创新能力.md": {
+      "hash": "001e4b516537d1a78f352e15c5e2446d",
+      "size": 2076,
+      "mtimeMs": 1789518693161
+    },
+    "wiki/concepts/小切口渐进扩展.md": {
+      "hash": "a23a04d867f8e85a7af40e0c4217a0b6",
+      "size": 1674,
+      "mtimeMs": 1789519124550
+    },
+    "wiki/concepts/小微企业客户分型.md": {
+      "hash": "9edb2faf3f398702fa5c7f6ffc12ebbd",
+      "size": 2249,
+      "mtimeMs": 1789518087659
+    },
+    "wiki/concepts/工业5.0.md": {
+      "hash": "c2c897344b622f2b20700cfd84081966",
+      "size": 571,
+      "mtimeMs": 1791290493245
+    },
+    "wiki/concepts/工业AI从自动化走向自主化.md": {
+      "hash": "dce3fd0c2ceb23bf32839772f1c8710f",
+      "size": 2112,
+      "mtimeMs": 1789518693139
+    },
+    "wiki/concepts/工业数据空间与电池护照.md": {
+      "hash": "8f7f0e479318788187336543847bd3f2",
+      "size": 1488,
+      "mtimeMs": 1791290493256
+    },
+    "wiki/concepts/工业本体与知识图谱.md": {
+      "hash": "964b250e2331107ca653b6cc2c428e88",
+      "size": 991,
+      "mtimeMs": 1791290493263
+    },
+    "wiki/concepts/幂等性与重试策略.md": {
+      "hash": "115ab7986949c478bdff1b8ea6996140",
+      "size": 1917,
+      "mtimeMs": 1789519124505
+    },
+    "wiki/concepts/挑刺智能体与多智能体校验.md": {
+      "hash": "f081aa56fdd7a1401ced74961defcd44",
+      "size": 1295,
+      "mtimeMs": 1789521428731
+    },
+    "wiki/concepts/排菜单式推广.md": {
+      "hash": "793e67c80d7e9705e6a2cb4717f060c7",
+      "size": 1935,
+      "mtimeMs": 1789518693164
+    },
+    "wiki/concepts/提示词注入拦截.md": {
+      "hash": "81bdbb08ba7cd5b16e3e698ef068f0f7",
+      "size": 1551,
+      "mtimeMs": 1789521428729
+    },
+    "wiki/concepts/数字劳动力.md": {
+      "hash": "ae82b18c131ae192e20d5b419b8564b3",
+      "size": 1215,
+      "mtimeMs": 1789517692338
+    },
+    "wiki/concepts/数字化成熟度自检.md": {
+      "hash": "5b8a16de517bc6ba5eedf32821c72bcc",
+      "size": 2074,
+      "mtimeMs": 1789518087649
+    },
+    "wiki/concepts/数字员工三个前提.md": {
+      "hash": "a579fcd402fe719ce932f28b5e3fbda8",
+      "size": 1186,
+      "mtimeMs": 1791290493222
+    },
+    "wiki/concepts/数据治理炒菜方法论.md": {
+      "hash": "d4de956c64d0061131f3e419195f92e8",
+      "size": 2433,
+      "mtimeMs": 1789518389951
+    },
+    "wiki/concepts/智能体三阶段跃迁.md": {
+      "hash": "0325b29184f3118c1c631b39e387a259",
+      "size": 2077,
+      "mtimeMs": 1791290493214
+    },
+    "wiki/concepts/智能体第一站不在车间.md": {
+      "hash": "3f989cfac1cc50e38ffa97e9b7ffd779",
+      "size": 1401,
+      "mtimeMs": 1791290493278
+    },
+    "wiki/concepts/最佳实践不可照搬.md": {
+      "hash": "fc56d7b3b9c2f37017d3f6a9decc7c58",
+      "size": 2001,
+      "mtimeMs": 1789517001017
+    },
+    "wiki/concepts/本体论.md": {
+      "hash": "0b93dfc830859671fbf7f590c8369140",
+      "size": 1361,
+      "mtimeMs": 1789517321993
+    },
+    "wiki/concepts/模型能力边界认知.md": {
+      "hash": "fc98b03b21369adea693b0ea34f89fb9",
+      "size": 1827,
+      "mtimeMs": 1789517001024
+    },
+    "wiki/concepts/沉淀之后用来干什么.md": {
+      "hash": "dcb4afe7a20c7c65a8dd217af80ac41a",
+      "size": 1686,
+      "mtimeMs": 1789521428754
+    },
+    "wiki/concepts/浏览器插件合规数据采集.md": {
+      "hash": "6f28ecb26c745b63155c5c683228af4b",
+      "size": 1797,
+      "mtimeMs": 1789521428752
+    },
+    "wiki/concepts/物理AI.md": {
+      "hash": "ab7054a3f3f63e4ef1b5f36815e8d77d",
+      "size": 1548,
+      "mtimeMs": 1791290493259
+    },
+    "wiki/concepts/用数据替代主观判断.md": {
+      "hash": "c8158c6869dc8c6676ef63cd932e8919",
+      "size": 1441,
+      "mtimeMs": 1789521428742
+    },
+    "wiki/concepts/白名单FAQ问答对与人工兜底.md": {
+      "hash": "bb7f025f506d6a3467c2fdbd2e4cbc26",
+      "size": 2381,
+      "mtimeMs": 1789521428726
+    },
+    "wiki/concepts/真实需求挖掘.md": {
+      "hash": "cd6b848e3d1c053241c1ef2bd69c91a8",
+      "size": 2735,
+      "mtimeMs": 1789517001009
+    },
+    "wiki/concepts/知识库与知识图谱.md": {
+      "hash": "ae5bd0cb922627e63c4ede9944b53f0f",
+      "size": 2372,
+      "mtimeMs": 1789517692319
+    },
+    "wiki/concepts/知识萃取.md": {
+      "hash": "2681c59f6e691327e3a0ef92cd389bc1",
+      "size": 2996,
+      "mtimeMs": 1789517692313
+    },
+    "wiki/concepts/知识萃取定性定量标准.md": {
+      "hash": "c27af5f92c8f6f34643747141a915695",
+      "size": 1814,
+      "mtimeMs": 1789517692322
+    },
+    "wiki/concepts/系统数据人员三大地基.md": {
+      "hash": "2227d47e12cd781c290a053996302aa6",
+      "size": 2733,
+      "mtimeMs": 1791290493266
+    },
+    "wiki/concepts/组合式创新与原生创新.md": {
+      "hash": "d0c045e6b3de453660c9bb0c500400a1",
+      "size": 1655,
+      "mtimeMs": 1789518693149
+    },
+    "wiki/concepts/组织经验复用与需求拒绝.md": {
+      "hash": "005d2383d3c729171d4e4833c9386f6f",
+      "size": 2142,
+      "mtimeMs": 1789517001019
+    },
+    "wiki/concepts/结构化闭环兜底.md": {
+      "hash": "26d62c369ac40d8651217a8d8a06ae23",
+      "size": 2100,
+      "mtimeMs": 1789519124449
+    },
+    "wiki/concepts/统一命名空间.md": {
+      "hash": "23f7fc097e7d2766be382b4872e3df59",
+      "size": 1217,
+      "mtimeMs": 1791290493253
+    },
+    "wiki/concepts/能跑与能用.md": {
+      "hash": "fa7c07c43830c382aa60218ee79b5fdd",
+      "size": 1461,
+      "mtimeMs": 1789519124485
+    },
+    "wiki/concepts/落地是业务动作加HRBP动作.md": {
+      "hash": "cfc1e0bc4fa22610f821273105605f29",
+      "size": 2560,
+      "mtimeMs": 1789518693174
+    },
+    "wiki/concepts/行业隐性知识与现场观察.md": {
+      "hash": "5a66899b30f56dbcfb18e289cf19b9d7",
+      "size": 2440,
+      "mtimeMs": 1789518087666
+    },
+    "wiki/concepts/补课成本.md": {
+      "hash": "22c548b0616c6dc8412fd426e79c9206",
+      "size": 1635,
+      "mtimeMs": 1789518693154
+    },
+    "wiki/concepts/规上工业企业数字化等级分布.md": {
+      "hash": "9879984b80d33cea540761498b46babd",
+      "size": 1267,
+      "mtimeMs": 1791290493282
+    },
+    "wiki/concepts/规则与灵活性平衡.md": {
+      "hash": "7b3364d4ca86f10848b75837dd03a725",
+      "size": 2028,
+      "mtimeMs": 1789516668705
+    },
+    "wiki/concepts/设计问题与设计劳动.md": {
+      "hash": "4aa4d7d6f64c086d5e7f8254b31a3f6c",
+      "size": 6401,
+      "mtimeMs": 1791364570678
+    },
+    "wiki/concepts/跨界新人破局.md": {
+      "hash": "c87f17eb3190630dee5da3edd28cf712",
+      "size": 2758,
+      "mtimeMs": 1789518389961
+    },
+    "wiki/concepts/跨行业快速学习第一性原理.md": {
+      "hash": "47508df31360660d3bb80c7e24ebd308",
+      "size": 2004,
+      "mtimeMs": 1789518389964
+    },
+    "wiki/concepts/跨越鸿沟.md": {
+      "hash": "5247f39f58c7edb64e1c86de3f1a7cd7",
+      "size": 1640,
+      "mtimeMs": 1789520061931
+    },
+    "wiki/concepts/通用办公AI工具与企业级方案边界.md": {
+      "hash": "b974b50aed4b4bc82dda3bcb3ae97d68",
+      "size": 2050,
+      "mtimeMs": 1789521428703
+    },
+    "wiki/concepts/道法术器.md": {
+      "hash": "b91695dcc20c9c896a4b1eacc18f73fd",
+      "size": 1593,
+      "mtimeMs": 1789517692324
+    },
+    "wiki/concepts/需求翻译.md": {
+      "hash": "a7a945380bf03be8f737fcebbbad4741",
+      "size": 2910,
+      "mtimeMs": 1789520061945
+    },
+    "wiki/concepts/需求翻译与既有业务转译能力是否应合并-2026-09-16-003517.md": {
+      "hash": "5c6b02ad4adbc94514fb7c9e23695eac",
+      "size": 541,
+      "mtimeMs": 1789518917811
+    },
+    "wiki/concepts/需求范围收敛与蔓延.md": {
+      "hash": "cbed9fb6cd1a639a8911bd2a1a5b6b34",
+      "size": 1985,
+      "mtimeMs": 1789518087657
+    },
+    "wiki/entities/AGIS.md": {
+      "hash": "41630190c3c936ba922cc73e9b9569ea",
+      "size": 608,
+      "mtimeMs": 1791290493203
+    },
+    "wiki/entities/AI人才季.md": {
+      "hash": "30b2cf8b998ece2f1cafa8425aebf2c2",
+      "size": 1629,
+      "mtimeMs": 1789516360823
+    },
+    "wiki/entities/CAMEL-AI.md": {
+      "hash": "d13a55e32a6384f0df9753887efebc84",
+      "size": 1291,
+      "mtimeMs": 1789519124345
+    },
+    "wiki/entities/CA咨询圈.md": {
+      "hash": "01d11a20634b74f8c3cb079fd661d22e",
+      "size": 1197,
+      "mtimeMs": 1789517321957
+    },
+    "wiki/entities/Catena-X.md": {
+      "hash": "8363a12910af3212901b318eed642e56",
+      "size": 730,
+      "mtimeMs": 1791290493181
+    },
+    "wiki/entities/Cherry-Studio.md": {
+      "hash": "6556834f8d6e254228301f39db407d6b",
+      "size": 1248,
+      "mtimeMs": 1789520125576
+    },
+    "wiki/entities/CodeBuddy.md": {
+      "hash": "d33bc121cd47b665cb545bfb6b863a08",
+      "size": 628,
+      "mtimeMs": 1791290493148
+    },
+    "wiki/entities/Datawhale.md": {
+      "hash": "c0817bd195cbb69fd23ca16e08b9cbe3",
+      "size": 1643,
+      "mtimeMs": 1789516360813
+    },
+    "wiki/entities/DeepSeek.md": {
+      "hash": "28bcdcea7d6d3161de3a00c311c96454",
+      "size": 1082,
+      "mtimeMs": 1789521428698
+    },
+    "wiki/entities/Eigent.md": {
+      "hash": "548af0794becfc18674fd9fc8a371ad9",
+      "size": 786,
+      "mtimeMs": 1789519124361
+    },
+    "wiki/entities/FDE-100.md": {
+      "hash": "7d2684bea08678ed5966743edbea5b57",
+      "size": 1522,
+      "mtimeMs": 1789518693134
+    },
+    "wiki/entities/Gousto.md": {
+      "hash": "f68d6531b9d428dee1dbd27695e4e3cf",
+      "size": 582,
+      "mtimeMs": 1791290493206
+    },
+    "wiki/entities/Hirschvogel.md": {
+      "hash": "bdea96d147ee20384249de1aef935151",
+      "size": 583,
+      "mtimeMs": 1791290493209
+    },
+    "wiki/entities/Jean.md": {
+      "hash": "aab651dc92f1154cb4b5f0bd1ee34d2d",
+      "size": 2190,
+      "mtimeMs": 1789517321964
+    },
+    "wiki/entities/Kevin.md": {
+      "hash": "0462fc8940f09c5ab8154166905dafc5",
+      "size": 2042,
+      "mtimeMs": 1789517321961
+    },
+    "wiki/entities/LVMH.md": {
+      "hash": "0c7c0285f8aef0070139cc6b85a17ead",
+      "size": 1044,
+      "mtimeMs": 1789516668693
+    },
+    "wiki/entities/Michael.md": {
+      "hash": "a87ad18e68fb4390e9311df9945f5fe4",
+      "size": 2793,
+      "mtimeMs": 1789520125574
+    },
+    "wiki/entities/Palantir.md": {
+      "hash": "097274979a17d5f72b31752ae9e055a7",
+      "size": 1491,
+      "mtimeMs": 1789516360821
+    },
+    "wiki/entities/PhysicsX.md": {
+      "hash": "562bc13d2f01fd15f4f482f6147777c9",
+      "size": 468,
+      "mtimeMs": 1791290493188
+    },
+    "wiki/entities/Regina.md": {
+      "hash": "2ff15a129fe7fb93a2ce69a7b42f1a58",
+      "size": 3047,
+      "mtimeMs": 1789520061959
+    },
+    "wiki/entities/WorkBuddy-Managed-Agents.md": {
+      "hash": "24a8c8df16bd700b223b671773cc7919",
+      "size": 964,
+      "mtimeMs": 1791290493145
+    },
+    "wiki/entities/WorkBuddy.md": {
+      "hash": "e1dbdd7d7d7eb8ed89572844fd06256b",
+      "size": 1638,
+      "mtimeMs": 1791290493141
+    },
+    "wiki/entities/XMPro.md": {
+      "hash": "4afd6ce13c52081c1f878dc7b4192a65",
+      "size": 621,
+      "mtimeMs": 1791290493178
+    },
+    "wiki/entities/agent-compiler.md": {
+      "hash": "f0dab4a91a1700f34088e139a29c59d4",
+      "size": 807,
+      "mtimeMs": 1789520061975
+    },
+    "wiki/entities/defi.md": {
+      "hash": "9a5eb47c6d3e145fbb21c9656bc59524",
+      "size": 195,
+      "mtimeMs": 1789520061843
+    },
+    "wiki/entities/dify.md": {
+      "hash": "d5385426e654d5b83c7864f3fe1cdd62",
+      "size": 1705,
+      "mtimeMs": 1789517000997
+    },
+    "wiki/entities/innovaker.md": {
+      "hash": "ec13622bcb69744ccb449b5e2d8926b5",
+      "size": 1416,
+      "mtimeMs": 1789520062011
+    },
+    "wiki/entities/simonaiagent-咨询师agent-compiler-开发者.md": {
+      "hash": "c83babd26becf2d455fb771d877217e4",
+      "size": 2864,
+      "mtimeMs": 1789520062025
+    },
+    "wiki/entities/上海叁点一四咨询管理有限公司.md": {
+      "hash": "c3f74a5014a35e96d6e9d14f692b0d1f",
+      "size": 929,
+      "mtimeMs": 1789517692307
+    },
+    "wiki/entities/中控技术.md": {
+      "hash": "e443fe0e336f249ae4657a25649f04bd",
+      "size": 1127,
+      "mtimeMs": 1791291470814
+    },
+    "wiki/entities/丰田.md": {
+      "hash": "da1274c52d1dc71fd431f2a6f1988d89",
+      "size": 1350,
+      "mtimeMs": 1791291470812
+    },
+    "wiki/entities/倍福-TwinCAT-CoAgent.md": {
+      "hash": "b2d2dbf66cbf357bbaf0970ae0304d8a",
+      "size": 1581,
+      "mtimeMs": 1791291470817
+    },
+    "wiki/entities/千金集团.md": {
+      "hash": "1b07fa56ec58ccd46b27afafe906f897",
+      "size": 2324,
+      "mtimeMs": 1789518693124
+    },
+    "wiki/entities/华锐精密.md": {
+      "hash": "84a52a4040228a60bc3619d1de92fcc7",
+      "size": 1409,
+      "mtimeMs": 1789518693129
+    },
+    "wiki/entities/博世.md": {
+      "hash": "cc387f7ac17bef49abbb41c9e7c71dc3",
+      "size": 1643,
+      "mtimeMs": 1791291470805
+    },
+    "wiki/entities/博禄.md": {
+      "hash": "e15adce3248b23830020b03192d3f6b8",
+      "size": 433,
+      "mtimeMs": 1791290493170
+    },
+    "wiki/entities/商汤科技.md": {
+      "hash": "df71fe878abe28c16706713c57357881",
+      "size": 211,
+      "mtimeMs": 1789520061850
+    },
+    "wiki/entities/嘉宾履历博士制造疑为博世转写错误-2026-09-16-002921.md": {
+      "hash": "c9af7bd52ccbf5ab08e60ab56e6710c1",
+      "size": 511,
+      "mtimeMs": 1789520062043
+    },
+    "wiki/entities/奔驰.md": {
+      "hash": "a712676ce22a53ce309ed52ef8d834ef",
+      "size": 709,
+      "mtimeMs": 1791290493185
+    },
+    "wiki/entities/子育.md": {
+      "hash": "ee63625c79fd1ed4b2606e83ca16e652",
+      "size": 1540,
+      "mtimeMs": 1789518693116
+    },
+    "wiki/entities/宝马.md": {
+      "hash": "b7007344102f680ef378f12f57cc9e90",
+      "size": 1545,
+      "mtimeMs": 1791291470809
+    },
+    "wiki/entities/实体defi疑为-dify名称需人工确认-2026-09-16-000528.md": {
+      "hash": "5ecfe49c147071fc040cec333491aef3",
+      "size": 604,
+      "mtimeMs": 1789520061990
+    },
+    "wiki/entities/广州视声智能.md": {
+      "hash": "6839012fa0be807f92ba7661e709f466",
+      "size": 1193,
+      "mtimeMs": 1791290493158
+    },
+    "wiki/entities/张新卓.md": {
+      "hash": "b952b5f1ef88195c47ea9ddf9cacb87f",
+      "size": 2894,
+      "mtimeMs": 1789518087641
+    },
+    "wiki/entities/得到APP.md": {
+      "hash": "67c2c8e7a4cf2af727be27124d556f1d",
+      "size": 1143,
+      "mtimeMs": 1789517692310
+    },
+    "wiki/entities/意林.md": {
+      "hash": "0700112a9e28b510fad1ad7ae87eef87",
+      "size": 1094,
+      "mtimeMs": 1789516668695
+    },
+    "wiki/entities/招商局重工海门基地.md": {
+      "hash": "d6d01b91357f033c8de7b309d9e22244",
+      "size": 630,
+      "mtimeMs": 1791290493196
+    },
+    "wiki/entities/施耐德电气武汉工厂.md": {
+      "hash": "018e2e332dd292a5413196dd6c76000a",
+      "size": 599,
+      "mtimeMs": 1791290493192
+    },
+    "wiki/entities/时代新材.md": {
+      "hash": "92b2b1ff4f5aa1191d9f858a8641da03",
+      "size": 1333,
+      "mtimeMs": 1789518693126
+    },
+    "wiki/entities/春生.md": {
+      "hash": "76aa758304e0fbc65bec4caa99614aa0",
+      "size": 1965,
+      "mtimeMs": 1789521428690
+    },
+    "wiki/entities/春风窑烤面包房.md": {
+      "hash": "ce9972e62bbd14d017b67989767ffd3d",
+      "size": 3047,
+      "mtimeMs": 1789518389934
+    },
+    "wiki/entities/普睿司曼.md": {
+      "hash": "6204226132fd3a00aabde4e1a56810d2",
+      "size": 539,
+      "mtimeMs": 1791290493200
+    },
+    "wiki/entities/智联招聘.md": {
+      "hash": "554d22f3476d4cacd731543ad21ccc1e",
+      "size": 1938,
+      "mtimeMs": 1789516360818
+    },
+    "wiki/entities/智谱.md": {
+      "hash": "d725497ba428c8aaaa610fb3f66d049f",
+      "size": 1389,
+      "mtimeMs": 1789518389937
+    },
+    "wiki/entities/木水.md": {
+      "hash": "6c3abcc2bd58b015dc81fe8a39526bd5",
+      "size": 2371,
+      "mtimeMs": 1789519124382
+    },
+    "wiki/entities/李思.md": {
+      "hash": "aa46c28579e72e9b8134f1803a7fd831",
+      "size": 2187,
+      "mtimeMs": 1789520062052
+    },
+    "wiki/entities/杭州拓径智询科技有限公司.md": {
+      "hash": "d13b29bcc37e657467731c635d18864a",
+      "size": 2736,
+      "mtimeMs": 1789518087644
+    },
+    "wiki/entities/查仕博咨询.md": {
+      "hash": "b86aa4e1e21a0804e429b3695aafbf7a",
+      "size": 973,
+      "mtimeMs": 1789517321970
+    },
+    "wiki/entities/株洲.md": {
+      "hash": "385afd03e22983b875b914ca3466903e",
+      "size": 1732,
+      "mtimeMs": 1789518693121
+    },
+    "wiki/entities/株洲产投集团.md": {
+      "hash": "9aed2e081ebe2f1b9a959c2d9e1daab9",
+      "size": 1306,
+      "mtimeMs": 1789518693132
+    },
+    "wiki/entities/汤霞玲.md": {
+      "hash": "b20d849a4247428c75037b9ec0a2e202",
+      "size": 2278,
+      "mtimeMs": 1789518693113
+    },
+    "wiki/entities/汪婷.md": {
+      "hash": "b00d7ec0aad5ec2217ccb09da020797b",
+      "size": 2465,
+      "mtimeMs": 1789516360816
+    },
+    "wiki/entities/烟台富美特.md": {
+      "hash": "7fc4a5f6c295aeaf2e2242d4a4c346a4",
+      "size": 1029,
+      "mtimeMs": 1791290493162
+    },
+    "wiki/entities/爱奇艺.md": {
+      "hash": "4f4b58109b17da20b6e6b313c7f3467c",
+      "size": 1716,
+      "mtimeMs": 1789518389940
+    },
+    "wiki/entities/玉鑫.md": {
+      "hash": "a12dc96cf870be08bae611e704b99f55",
+      "size": 1478,
+      "mtimeMs": 1789520125571
+    },
+    "wiki/entities/王仿.md": {
+      "hash": "d04e338ddeeecf2946d1fe04da0cc153",
+      "size": 2606,
+      "mtimeMs": 1789520125579
+    },
+    "wiki/entities/珠海天威飞马.md": {
+      "hash": "9728c1bca5744741da84673e4a18f95a",
+      "size": 1399,
+      "mtimeMs": 1791290493154
+    },
+    "wiki/entities/第九课主讲吕老师赵波姓名待确认.md": {
+      "hash": "ef38c4171f7edd8836d05d73496e1e4f",
+      "size": 2908,
+      "mtimeMs": 1789521428693
+    },
+    "wiki/entities/罗克韦尔.md": {
+      "hash": "623dc2fd108dc6ee6715ae75c7f6de70",
+      "size": 665,
+      "mtimeMs": 1791290493174
+    },
+    "wiki/entities/腾讯ima.md": {
+      "hash": "cb32ce9c5cad673892a213ece510edbe",
+      "size": 1471,
+      "mtimeMs": 1791291470794
+    },
+    "wiki/entities/腾讯乐享.md": {
+      "hash": "ad5b23766c9ddb860eee66a1f08bd7f5",
+      "size": 1245,
+      "mtimeMs": 1791291470797
+    },
+    "wiki/entities/腾讯云.md": {
+      "hash": "e9b97b77334b5c7669ffcb40fe2178c2",
+      "size": 845,
+      "mtimeMs": 1791290493138
+    },
+    "wiki/entities/腾讯云ADP-for-AOI.md": {
+      "hash": "e7cb189c473c6e1d627c959238eb2daf",
+      "size": 810,
+      "mtimeMs": 1791290493151
+    },
+    "wiki/entities/腾讯云数链通.md": {
+      "hash": "dadd5413a49e8a79263c4bb08d8be101",
+      "size": 1510,
+      "mtimeMs": 1791291470799
+    },
+    "wiki/entities/腾讯混元.md": {
+      "hash": "614bc8f9007aefb882170d942de56eda",
+      "size": 1258,
+      "mtimeMs": 1791291470802
+    },
+    "wiki/entities/腾讯研究院.md": {
+      "hash": "91f271d0162372cb2add2d8f087cd3ab",
+      "size": 684,
+      "mtimeMs": 1791290493134
+    },
+    "wiki/entities/花猫社区.md": {
+      "hash": "51d12fbeb2bb032f1e2e5f04bfb269ac",
+      "size": 1924,
+      "mtimeMs": 1789518693119
+    },
+    "wiki/entities/苏鹏.md": {
+      "hash": "c3684893d9e34f9408881c5ee631e4de",
+      "size": 1504,
+      "mtimeMs": 1789517000994
+    },
+    "wiki/entities/西门子-Eigen工程智能体.md": {
+      "hash": "b28ac167ae488c5f420eab95a0b76976",
+      "size": 2018,
+      "mtimeMs": 1791291470823
+    },
+    "wiki/entities/西门子.md": {
+      "hash": "62815aadf68a41fc28ab6bec3a2fec6e",
+      "size": 1503,
+      "mtimeMs": 1791290493166
+    },
+    "wiki/entities/赵艺琳.md": {
+      "hash": "65618c3d6aa1213885f2f7aa02446eb3",
+      "size": 2990,
+      "mtimeMs": 1789518529265
+    },
+    "wiki/entities/通义千问.md": {
+      "hash": "19b58fce418ddc180ee79556d2709130",
+      "size": 1084,
+      "mtimeMs": 1789521428695
+    },
+    "wiki/entities/陈住气.md": {
+      "hash": "b18b5da078681296779b6cecf96195c1",
+      "size": 2895,
+      "mtimeMs": 1789518389931
+    },
+    "wiki/entities/陈力-Charles.md": {
+      "hash": "7900a9a62fed1b25ddb9bdbd6ea3b25d",
+      "size": 2808,
+      "mtimeMs": 1789517321967
+    },
+    "wiki/entities/陈彤.md": {
+      "hash": "dac5c2d94932cd5774e13ec1f6b15ffc",
+      "size": 3481,
+      "mtimeMs": 1789519124297
+    },
+    "wiki/entities/霍尼韦尔-Experion-Cognition.md": {
+      "hash": "00670c41fc6bc36fc4a210bf1a5867fb",
+      "size": 1333,
+      "mtimeMs": 1791291470820
+    },
+    "wiki/findings/AI产品用户错位案例.md": {
+      "hash": "5043d6afe3a7b8e2a81ef1fce2af905e",
+      "size": 2283,
+      "mtimeMs": 1789520062089
+    },
+    "wiki/findings/Agent线上研发小组与AI短剧协作案例.md": {
+      "hash": "dd78d13cfef2eb668f47cb9ee019c685",
+      "size": 1814,
+      "mtimeMs": 1789521428767
+    },
+    "wiki/findings/BOM基线核对智能体案例.md": {
+      "hash": "8f99cfdc6f11fa62e895ac9a46b42ce4",
+      "size": 1514,
+      "mtimeMs": 1791290493290
+    },
+    "wiki/findings/B站UP主团队扩张案例.md": {
+      "hash": "56da6f741cee0e3a64099d7a8352b347",
+      "size": 1998,
+      "mtimeMs": 1789518087673
+    },
+    "wiki/findings/ChatBI项目失败潮案例.md": {
+      "hash": "2ebd61932fefc39e2f3e71e15ed187d2",
+      "size": 2242,
+      "mtimeMs": 1789517001048
+    },
+    "wiki/findings/LVMH客服搜狗输入法案例.md": {
+      "hash": "d504a0350e7fa0dbf18b24f214572b2f",
+      "size": 2032,
+      "mtimeMs": 1789516668725
+    },
+    "wiki/findings/PMC排产插单智能体案例.md": {
+      "hash": "3e327e10c76cc2511fe49cf440ad0663",
+      "size": 1700,
+      "mtimeMs": 1791290493287
+    },
+    "wiki/findings/SOP生成与校验智能体案例.md": {
+      "hash": "137fc3389079948915eb23480ac179f1",
+      "size": 1680,
+      "mtimeMs": 1791290493293
+    },
+    "wiki/findings/上海金融企业RAG白名单与人工兜底案例.md": {
+      "hash": "0fbde789ff49b6ac156ef9b577541208",
+      "size": 2224,
+      "mtimeMs": 1789521428762
+    },
+    "wiki/findings/上海铸锻公司老炉长经验AI化案例.md": {
+      "hash": "ea545e390d86237f9ac82f0db13df269",
+      "size": 1031,
+      "mtimeMs": 1791290493323
+    },
+    "wiki/findings/中铁宝桥工人经验AI化案例.md": {
+      "hash": "30bbcd56f6d04f18968274c865b0aabe",
+      "size": 947,
+      "mtimeMs": 1791290493330
+    },
+    "wiki/findings/二轮电动车生产异常信息智能体案例.md": {
+      "hash": "02d187c4b67ae6810954b483a199dcbd",
+      "size": 1714,
+      "mtimeMs": 1789521428759
+    },
+    "wiki/findings/内部制度查询与FDE方案生成场景选型案例.md": {
+      "hash": "490bbe5bf4306c66c68ab594811cabfc",
+      "size": 2174,
+      "mtimeMs": 1789521428770
+    },
+    "wiki/findings/千金集团37智能体案例.md": {
+      "hash": "7b15eb2a3813ac5ee6efedec5b2d709f",
+      "size": 2978,
+      "mtimeMs": 1789518693177
+    },
+    "wiki/findings/四万人企业百名萃取师案例.md": {
+      "hash": "33c8aae566bcaaae4c156e2c1a0ba3aa",
+      "size": 2459,
+      "mtimeMs": 1789517692343
+    },
+    "wiki/findings/图纸询价智能报价案例.md": {
+      "hash": "56588395f3f8cb3e4f2e26d09367b307",
+      "size": 1538,
+      "mtimeMs": 1791290493299
+    },
+    "wiki/findings/外贸公司大客户破冰萃取案例.md": {
+      "hash": "a805bfebe1a818f21b049357ea4d74cd",
+      "size": 2846,
+      "mtimeMs": 1789517692351
+    },
+    "wiki/findings/大外资营销端AI场景案例.md": {
+      "hash": "c5ae48e50f0d411186e1589f4d59c75e",
+      "size": 2410,
+      "mtimeMs": 1789517322026
+    },
+    "wiki/findings/客服AI质检全量覆盖案例.md": {
+      "hash": "438a3c943a0176c5a2703457fd2e1212",
+      "size": 1949,
+      "mtimeMs": 1789516668722
+    },
+    "wiki/findings/对账与开票核对智能体案例.md": {
+      "hash": "a8a39741df1cdc10ff5a397e543a6142",
+      "size": 1854,
+      "mtimeMs": 1791290493309
+    },
+    "wiki/findings/工业刀具左右脑AI案例.md": {
+      "hash": "0653dcd1f11af2726b69325374cd227d",
+      "size": 2216,
+      "mtimeMs": 1789517322007
+    },
+    "wiki/findings/广州视声供应链决策提效案例.md": {
+      "hash": "0719b618744b76a4d49b39847b2ca271",
+      "size": 2672,
+      "mtimeMs": 1791290493316
+    },
+    "wiki/findings/开炉通知系统低成本开发案例.md": {
+      "hash": "31c38094d34f45fea01d627a7c193c96",
+      "size": 3482,
+      "mtimeMs": 1789518389971
+    },
+    "wiki/findings/成都造酒企业竞品比价浏览器插件案例.md": {
+      "hash": "6072258a63faa67cf6b626697b2f734e",
+      "size": 1649,
+      "mtimeMs": 1789521428764
+    },
+    "wiki/findings/报修受理与派工决策案例.md": {
+      "hash": "b1eb3e0a2e3607a4595709db98dcc4be",
+      "size": 2128,
+      "mtimeMs": 1791290493303
+    },
+    "wiki/findings/招商局重工海门基地灯塔工厂提效案例.md": {
+      "hash": "b107a576c2297bc5c63c7712b97b1697",
+      "size": 978,
+      "mtimeMs": 1791290493333
+    },
+    "wiki/findings/新加坡企业服务伪需求案例.md": {
+      "hash": "075c5cf7bac052a09f25023e2d53311c",
+      "size": 2192,
+      "mtimeMs": 1789517322010
+    },
+    "wiki/findings/新媒体矩阵团队案例.md": {
+      "hash": "dc8cb94f82304a1623b52efb60d953d2",
+      "size": 3184,
+      "mtimeMs": 1789518087671
+    },
+    "wiki/findings/施耐德电气武汉工厂技能缺口AI识别案例.md": {
+      "hash": "e8646757e7f67cf9c014f2b98b29dd64",
+      "size": 973,
+      "mtimeMs": 1791290493326
+    },
+    "wiki/findings/旅行社AI场景分化案例.md": {
+      "hash": "f3d099a3967555ff016c81de44c30757",
+      "size": 1928,
+      "mtimeMs": 1789517322016
+    },
+    "wiki/findings/时代新材风电叶片AI检测案例.md": {
+      "hash": "2d987807feaef296002ae9d6643cf3d9",
+      "size": 2089,
+      "mtimeMs": 1789518693180
+    },
+    "wiki/findings/株洲产线AI案例分布规律.md": {
+      "hash": "0bdb53ab80890f3d3205d216f9d47138",
+      "size": 2576,
+      "mtimeMs": 1789518693184
+    },
+    "wiki/findings/污水厂零预算数字员工案例.md": {
+      "hash": "a51e2db27951e12f92aed0379aa002cc",
+      "size": 2179,
+      "mtimeMs": 1789518693182
+    },
+    "wiki/findings/烟台富美特AI应用案例.md": {
+      "hash": "049a3c46900fe770feb2785b9d464068",
+      "size": 2525,
+      "mtimeMs": 1791290493319
+    },
+    "wiki/findings/环保设备厂设计出图案例.md": {
+      "hash": "6b8e02d3d3091bfcfb24030820442a3a",
+      "size": 1956,
+      "mtimeMs": 1789517322004
+    },
+    "wiki/findings/珠海天威飞马五大业务智能体案例.md": {
+      "hash": "f7b5d9104b73e58e40fccc2350ba7bfc",
+      "size": 2548,
+      "mtimeMs": 1791290493312
+    },
+    "wiki/findings/社区独居老人AI相框案例.md": {
+      "hash": "a1b7cb3c6009f0e7fbc4600d31f942a9",
+      "size": 2025,
+      "mtimeMs": 1789517322021
+    },
+    "wiki/findings/纺织工厂新品研发智能体案例.md": {
+      "hash": "5407a8ff58ab88f8869f6cae338f4672",
+      "size": 4158,
+      "mtimeMs": 1789517692346
+    },
+    "wiki/findings/经营复盘智能体案例.md": {
+      "hash": "2b420751c4d1dc1b31458a03fc47aa47",
+      "size": 1687,
+      "mtimeMs": 1791290493306
+    },
+    "wiki/findings/美业巡店需求案例.md": {
+      "hash": "1bfa6acfbaa1bf2298d5088e5905761b",
+      "size": 1921,
+      "mtimeMs": 1789517322024
+    },
+    "wiki/findings/药企HCP问答流程变化案例.md": {
+      "hash": "f9ebc1398ba181d4be3e11b16e848309",
+      "size": 2343,
+      "mtimeMs": 1789517322030
+    },
+    "wiki/findings/药企医药助手销售陪练拒绝案例.md": {
+      "hash": "a71a37d84bce5b6e1c90b6926d07f5b0",
+      "size": 2040,
+      "mtimeMs": 1789520062106
+    },
+    "wiki/findings/规上工业企业数字化等级分布.md": {
+      "hash": "d7bb912282f8555ef04649f1663f3ebb",
+      "size": 1480,
+      "mtimeMs": 1791290493337
+    },
+    "wiki/findings/跨境电商达人建联AI系统案例.md": {
+      "hash": "eb25d2b1f0b097bc05f59f3ff6a7bb5e",
+      "size": 5212,
+      "mtimeMs": 1789519124640
+    },
+    "wiki/findings/银行客服归因助手案例.md": {
+      "hash": "542d856f1280088d03b6401d631b7253",
+      "size": 2305,
+      "mtimeMs": 1789517692349
+    },
+    "wiki/findings/锂电池设计稿知识库案例.md": {
+      "hash": "78a6a39ba7392ced640d91bb3fbdf7f6",
+      "size": 2063,
+      "mtimeMs": 1789517001045
+    },
+    "wiki/findings/面包房AI落地全流程案例.md": {
+      "hash": "d4d722c1ffbfe27bf13651107774c5ef",
+      "size": 4306,
+      "mtimeMs": 1789518389967
+    },
+    "wiki/findings/餐饮采购预测失败案例.md": {
+      "hash": "0b3b1bce5c25b6d8d73956efc7bc3bf1",
+      "size": 2114,
+      "mtimeMs": 1789517322018
+    },
+    "wiki/findings/饮品行业营销活动命名清洗案例.md": {
+      "hash": "9e99318007ae5af65506071fc3943eba",
+      "size": 2017,
+      "mtimeMs": 1789516668730
+    },
+    "wiki/findings/骨科医院AI读片效率反降案例.md": {
+      "hash": "9b8aff7d50aa3f37efe8a72c2f48901f",
+      "size": 1718,
+      "mtimeMs": 1789517322012
+    },
+    "wiki/findings/黑河物流装车老师傅经验案例.md": {
+      "hash": "05d44793f52f7960c04c8d0015e4594a",
+      "size": 2148,
+      "mtimeMs": 1789516668720
+    },
+    "wiki/findings/齐料缺料预警智能体案例.md": {
+      "hash": "d9f7428ae0fdf769a05e374e508f1f20",
+      "size": 1789,
+      "mtimeMs": 1791290493296
+    },
+    "wiki/index.md": {
+      "hash": "775c4449672e13ccc35396ad7b034e38",
+      "size": 17587,
+      "mtimeMs": 1791291470839
+    },
+    "wiki/log.md": {
+      "hash": "c2c17a1169cde357b0675b081a4ec33b",
+      "size": 13430,
+      "mtimeMs": 1791291470842
+    },
+    "wiki/methodology/假设驱动验证闭环.md": {
+      "hash": "dbdb535d7d8f63210da967918922438c",
+      "size": 2363,
+      "mtimeMs": 1789517321998
+    },
+    "wiki/methodology/场景工程实证工程复利工程.md": {
+      "hash": "c5e9779f95fac7cbfbb625f9e37ab1de",
+      "size": 2325,
+      "mtimeMs": 1791290493284
+    },
+    "wiki/overview.md": {
+      "hash": "3a6b8de12b70516be93fe9f2f947b45c",
+      "size": 210,
+      "mtimeMs": 1789516146337
+    },
+    "wiki/queries/FDE项目如何确保验收与收款.md": {
+      "hash": "8fbc9fad9993c58b443377148cd09f75",
+      "size": 2445,
+      "mtimeMs": 1789517322032
+    },
+    "wiki/queries/Pantheon体系Echo角色是什么.md": {
+      "hash": "9392d1ef4d1b78e795cdecf966b8c2b0",
+      "size": 1512,
+      "mtimeMs": 1789518087675
+    },
+    "wiki/queries/RAG准确率能否突破95.md": {
+      "hash": "b0df4835b1202501004f294a8bb1a629",
+      "size": 1820,
+      "mtimeMs": 1789521428772
+    },
+    "wiki/queries/research-fde-人社部新职业名单与证书体系细节-2026-09-16-001538-research-2.md": {
+      "hash": "d47f258bf74e59fa2ca1407ca793666f",
+      "size": 10899,
+      "mtimeMs": 1789520062196
+    },
+    "wiki/queries/research-fde-收款难普遍性待验证-2026-09-16-002817-research-22.md": {
+      "hash": "ba352f40bc39243c564c4833dbb46b69",
+      "size": 16507,
+      "mtimeMs": 1789518497618
+    },
+    "wiki/queries/research-openclaw-缺少独立页面-2026-09-16-003457-research-33.md": {
+      "hash": "2dbfaeb7bcb4be9cb3ad54da18da4c53",
+      "size": 14614,
+      "mtimeMs": 1789520062160
+    },
+    "wiki/queries/research-workbuddy工具名为逐字稿转写真实产品名待核实-2026-09-16-003533-research-31.md": {
+      "hash": "69174dcca68e6cf9d85677bae6616ebe",
+      "size": 13201,
+      "mtimeMs": 1789520062148
+    },
+    "wiki/queries/research-三课综合供给侧人才市场与企业内部三视角的-fde-落地全景-2026-09-16-002731-research-21.md": {
+      "hash": "e30e7c2cb7afb097bcfb8fdd5f156563",
+      "size": 21455,
+      "mtimeMs": 1789520062298
+    },
+    "wiki/queries/research-上海工业老师傅经验数据集计划需外部证据核验-2026-10-06-130000-research-1.md": {
+      "hash": "4d3735f29a753ca4578295b43994dfaa",
+      "size": 15346,
+      "mtimeMs": 1791291600302
+    },
+    "wiki/queries/research-中车株机焊接工业大模型-2026-09-16-003851-research-34.md": {
+      "hash": "8a3c60855d99193fc140baf07cb52e9e",
+      "size": 14783,
+      "mtimeMs": 1789520062291
+    },
+    "wiki/queries/research-交叉验证-camel-ai-与-eigent-的公开资料及关键轶事-2026-09-16-004547-research-46.md": {
+      "hash": "827dec9eccba9cf5235cf50d4d79dc18",
+      "size": 10704,
+      "mtimeMs": 1789520062203
+    },
+    "wiki/queries/research-交叉验证智联招聘口径的就业数据-2026-09-16-001521-research-1.md": {
+      "hash": "6ea11981b0d7e05a17d1559ebeff097c",
+      "size": 11424,
+      "mtimeMs": 1789520062113
+    },
+    "wiki/queries/research-从业者量化基准70-80-替代50-提效2x-体验阈值缺乏外部佐证-2026-09-16-002637-research-18.md": {
+      "hash": "2bf19cc2e92f98ed5a7e77fee53d7d92",
+      "size": 15740,
+      "mtimeMs": 1789518397099
+    },
+    "wiki/queries/research-名菜模式抽象复用与计算美食学研究的对照验证-2026-09-16-003923-research-37.md": {
+      "hash": "4417a327e35d2c471be0fb7d50d6e2ce",
+      "size": 13221,
+      "mtimeMs": 1789519163879
+    },
+    "wiki/queries/research-回写更新既有概念页demo与生产落地鸿沟-与-human-in-the-loop人-2026-09-16-004511-research-44.md": {
+      "hash": "f008b265c29990bb1758581695e73539",
+      "size": 13883,
+      "mtimeMs": 1789520062215
+    },
+    "wiki/queries/research-将嘉宾五级成熟度模型与公开企业-ai-成熟度框架对标-2026-09-16-002915-research-23.md": {
+      "hash": "d0119a65bf14760126e4f3d944785c1e",
+      "size": 23786,
+      "mtimeMs": 1789518555133
+    },
+    "wiki/queries/research-来源勘误课次编号人名顶轮王一棵与术语opc待核实-2026-09-16-004228-research-43.md": {
+      "hash": "dd004f74a206b53b5833d2a2dc875f87",
+      "size": 12906,
+      "mtimeMs": 1789520062255
+    },
+    "wiki/queries/research-核实微信服务号模板消息现行规则对开炉通知系统的约束-2026-09-16-003808-research-36.md": {
+      "hash": "6ed6c88de794939f35acdd056c86f335",
+      "size": 19799,
+      "mtimeMs": 1789520062251
+    },
+    "wiki/queries/research-核实课次编号人名与opc术语-2026-09-16-003844-research-35.md": {
+      "hash": "12926f8cf89a9c87ff24da5de2a50393",
+      "size": 10380,
+      "mtimeMs": 1789520062236
+    },
+    "wiki/queries/research-核实陈住气真实姓名与glm52-十二小时写收银系统传闻-2026-09-16-003955-research-38.md": {
+      "hash": "05112e1152e1e15b7430cb75ded0b0f3",
+      "size": 8429,
+      "mtimeMs": 1789519195173
+    },
+    "wiki/queries/research-检索李思公开文章与-dify-生态资料以交叉验证本课观点-2026-09-16-002757-research-20.md": {
+      "hash": "a74e6e2cf5ea6312c0fe1b28490df3af",
+      "size": 18181,
+      "mtimeMs": 1789520062284
+    },
+    "wiki/queries/research-溯源-mit95-生成式ai试点未产生可衡量业务影响研究-2026-09-16-001443-research-3.md": {
+      "hash": "0b5cb77b1b78f990fb1fcefa5dbbe92b",
+      "size": 12213,
+      "mtimeMs": 1789520062135
+    },
+    "wiki/queries/research-考证pantheon-体系与echo-角色的所指-2026-09-16-004051-research-41.md": {
+      "hash": "e4f8a35695ccddcee4104a135a0d48b8",
+      "size": 12359,
+      "mtimeMs": 1789519251056
+    },
+    "wiki/queries/research-获取并入库fde-案例-100-第一册开源案例集-2026-09-16-004220-research-42.md": {
+      "hash": "01de5db377bbd158cfa01bce0e684492",
+      "size": 18600,
+      "mtimeMs": 1789520062276
+    },
+    "wiki/queries/research-获取并收录数字化自检表原始材料-2026-09-16-004034-research-40.md": {
+      "hash": "ffd68e1ad177df09d87fb6fc14b5d96a",
+      "size": 23771,
+      "mtimeMs": 1789520062242
+    },
+    "wiki/queries/research-获取数字化自检表原始材料以补全概念页-2026-09-16-004034-research-39.md": {
+      "hash": "252c6c9e413d4b0bb33cf354e37395f7",
+      "size": 14124,
+      "mtimeMs": 1789520062222
+    },
+    "wiki/queries/research-补充李思的公开文章与-dify-生态资料以交叉验证观点-2026-09-16-002715-research-19.md": {
+      "hash": "d7d319031882f2da9099f90fadb6ed7d",
+      "size": 16235,
+      "mtimeMs": 1789520062269
+    },
+    "wiki/queries/research-跟进嘉宾承诺分享的纺织工厂知识图谱脱敏材料-2026-09-16-003459-research-32.md": {
+      "hash": "1f8a145190dd3fe40d75bba0de9ccdac",
+      "size": 9528,
+      "mtimeMs": 1789520062180
+    },
+    "wiki/queries/research-跨课程综述供给侧人才市场与企业内部三视角的-fde-落地全景-2026-09-16-002928-research-24.md": {
+      "hash": "061ed4f2494ce21f6b5bd81cc5eb1a1c",
+      "size": 23792,
+      "mtimeMs": 1789520062174
+    },
+    "wiki/queries/research-转录术语校正与-langgraphclaude-codevibe-coding-独-2026-09-16-002621-research-17.md": {
+      "hash": "4edafb45a006ccd3a795f9d81945dddb",
+      "size": 19718,
+      "mtimeMs": 1789518381496
+    },
+    "wiki/queries/research-追踪第十课直播后评论区问答附录的发布与回填-2026-09-16-004510-research-45.md": {
+      "hash": "67a146ab38a952384f8118ec9269e450",
+      "size": 9611,
+      "mtimeMs": 1789520062264
+    },
+    "wiki/queries/人设智能体沉淀后该用在哪里.md": {
+      "hash": "3cc4d507a85428c81072c1be8e81d332",
+      "size": 1578,
+      "mtimeMs": 1789521428774
+    },
+    "wiki/queries/工业大模型底座是否有成功案例.md": {
+      "hash": "bb883b7cfebefaace1862edf3706af72",
+      "size": 1933,
+      "mtimeMs": 1789518693187
+    },
+    "wiki/queries/智能体第一站是否应在车间.md": {
+      "hash": "4e5ba7c3ea35821a5e2d9786f9c62ac5",
+      "size": 1628,
+      "mtimeMs": 1791290493340
+    },
+    "wiki/queries/知识萃取的定量标准是什么.md": {
+      "hash": "4a010d19d718ebe4bb1c956c2dde42db",
+      "size": 1446,
+      "mtimeMs": 1789517692341
+    },
+    "wiki/sources/16-datawhale-fde实战营--26-datawhale社区fde-来碰头-816-线下场--ob1wdk.md": {
+      "hash": "dec79ea1004923a2622ad9a46499c941",
+      "size": 6724,
+      "mtimeMs": 1789520125568
+    },
+    "wiki/sources/16-datawhale-fde实战营--32-datawhale-fde实战营第四课什么样的-ai-场景值得做--17k8d1u.md": {
+      "hash": "22f13ff4e22f6e21482d622c2229fd09",
+      "size": 4736,
+      "mtimeMs": 1789520062302
+    },
+    "wiki/sources/16-datawhale-fde实战营--39-datawhale社区fde实战课第七课-ai-落地前企业知识如何变成可用资产--oxxrot.md": {
+      "hash": "4fca9d4e52bf63a80ec932c4593a43af",
+      "size": 8625,
+      "mtimeMs": 1789517692301
+    },
+    "wiki/sources/16-datawhale-fde实战营--40-datawhale社区fde实战课第五课从老板的一句话到一套可落地的-ai-方案--j09zjc.md": {
+      "hash": "7065826e622dbf3864e24492a9c336d4",
+      "size": 13843,
+      "mtimeMs": 1789518087639
+    },
+    "wiki/sources/16-datawhale-fde实战营--47-datawhale社区fde实战课第十课从-demo-到生产一次企业-ai-架构选择与部署复盘--1n9napz.md": {
+      "hash": "cdc25a96018942f982c7850502b41742",
+      "size": 9198,
+      "mtimeMs": 1789519124247
+    },
+    "wiki/sources/16-datawhale-fde实战营--48-datawhale-fde实战营第三课企业ai落地中的知识梳理与应用讨论-2026年08月26日--1wg8xr7.md": {
+      "hash": "d9e32b299c04ccfadb3c56fb3b3445a6",
+      "size": 6047,
+      "mtimeMs": 1789520062305
+    },
+    "wiki/sources/16-datawhale-fde实战营--48-datawhale社区fde实战课第十一课ai-如何真正进入生产现场而不只是停留在演示-demo--gvd1l3.md": {
+      "hash": "ba5dfc5076c7284b5929f7f89f9a9f1f",
+      "size": 8939,
+      "mtimeMs": 1789518693110
+    },
+    "wiki/sources/16-datawhale-fde实战营--52-datawhale-fde实战营第一课ai与fde人才就业趋势访谈-2026年08月11日-来自得到大脑--k9lex9.md": {
+      "hash": "77900c4dd08c879c71cd2f4212609420",
+      "size": 12846,
+      "mtimeMs": 1789516360810
+    },
+    "wiki/sources/16-datawhale-fde实战营--54-datawhale社区fde实战课第六课ai在实体面包房的落地经验分享-2026年08月23日-来自得到大脑--1hzrydw.md": {
+      "hash": "1e08858879e61efc351d51c19a3b3c9d",
+      "size": 9781,
+      "mtimeMs": 1789518389928
+    },
+    "wiki/sources/16-datawhale-fde实战营--58-datawhale-fde实战营第二课企业ai落地的客户需求判断与实战经验分享-2026年08月12日-来自得到大脑--1230pba.md": {
+      "hash": "3da1714dc3388191af9966bd6873a747",
+      "size": 10542,
+      "mtimeMs": 1789520062310
+    },
+    "wiki/sources/16-datawhale-fde实战营--59-datawhale社区fde实战课第九课企业ai落地技术选型讨论-模型rag工作流与agent-2026年09月01日--ylaxq2.md": {
+      "hash": "fe05304b89697c22bdc038bc7b797552",
+      "size": 7365,
+      "mtimeMs": 1789521428687
+    },
+    "wiki/sources/迈向自适应制造：制造业智能体实践白皮书.md": {
+      "hash": "8cb2a62d10ecf8feda7b7eecd43d02a1",
+      "size": 23791,
+      "mtimeMs": 1791291470790
+    }
+  }
+}

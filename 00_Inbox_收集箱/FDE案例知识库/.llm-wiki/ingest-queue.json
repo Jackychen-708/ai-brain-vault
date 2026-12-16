@@ -1,0 +1,62 @@
+[
+  {
+    "id": "ingest-1794130824275-q1y26b",
+    "projectId": "33d58ef1-dc57-4243-9e13-9a619f1ddbb8",
+    "sourcePath": "raw/sources/Datawhale FDE实战营/2026-10-07-PRINCE可靠智能体.md",
+    "folderContext": "Datawhale FDE实战营",
+    "status": "pending",
+    "addedAt": 1794130824275,
+    "error": null,
+    "retryCount": 0
+  },
+  {
+    "id": "ingest-1794130824275-n95y6p",
+    "projectId": "33d58ef1-dc57-4243-9e13-9a619f1ddbb8",
+    "sourcePath": "raw/sources/Datawhale FDE实战营/2026-10-07-生成式AI质检.md",
+    "folderContext": "Datawhale FDE实战营",
+    "status": "pending",
+    "addedAt": 1794130824275,
+    "error": null,
+    "retryCount": 0
+  },
+  {
+    "id": "ingest-1794130824275-7vzr4z",
+    "projectId": "33d58ef1-dc57-4243-9e13-9a619f1ddbb8",
+    "sourcePath": "raw/sources/Datawhale FDE实战营/逐字稿：FDE实战营No.13 _ AI 应用不是做完就能交：测试、验收与迭代闭环怎么设计？.md",
+    "folderContext": "Datawhale FDE实战营",
+    "status": "pending",
+    "addedAt": 1794130824275,
+    "error": null,
+    "retryCount": 0
+  },
+  {
+    "id": "ingest-1794130824275-8rz95n",
+    "projectId": "33d58ef1-dc57-4243-9e13-9a619f1ddbb8",
+    "sourcePath": "raw/sources/Datawhale FDE实战营/逐字稿：FDE实战营No.14 _ 央国企的AI原生应用，难点从来不在技术上——真实项目复盘.md",
+    "folderContext": "Datawhale FDE实战营",
+    "status": "pending",
+    "addedAt": 1794130824275,
+    "error": null,
+    "retryCount": 0
+  },
+  {
+    "id": "ingest-1794130824275-dem60d",
+    "projectId": "33d58ef1-dc57-4243-9e13-9a619f1ddbb8",
+    "sourcePath": "raw/sources/Datawhale FDE实战营/逐字稿：FDE实战营No.15 _ AI+大消费：从前沿部署工程，到前沿部署增长.md",
+    "folderContext": "Datawhale FDE实战营",
+    "status": "pending",
+    "addedAt": 1794130824275,
+    "error": null,
+    "retryCount": 0
+  },
+  {
+    "id": "ingest-1794130824275-j6223q",
+    "projectId": "33d58ef1-dc57-4243-9e13-9a619f1ddbb8",
+    "sourcePath": "raw/sources/Datawhale FDE实战营/逐字稿：FDE实战营No.16 _ 从项目交付到持续运营：AI 应用如何真正进入企业工作流？.md",
+    "folderContext": "Datawhale FDE实战营",
+    "status": "pending",
+    "addedAt": 1794130824275,
+    "error": null,
+    "retryCount": 0
+  }
+]
